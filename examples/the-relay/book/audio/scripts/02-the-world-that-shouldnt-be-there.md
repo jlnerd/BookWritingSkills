@@ -1,8 +1,8 @@
 ---
-title: The World That Shouldn't Be There
+title: Chapter 2: The World That Shouldn't Be There
 source: docs/the-relay/02-the-world-that-shouldnt-be-there.md
 ---
-Narrator: The World That Shouldn't Be There.
+Narrator: Chapter 2: The World That Shouldn't Be There.
 Ruth: I looked up your little world,
 Narrator: said Ruth.
 Ruth: It can't have formed there. When that star swelled up, the little world would have been inside it.

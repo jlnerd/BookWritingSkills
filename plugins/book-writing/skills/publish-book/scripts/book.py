@@ -96,6 +96,12 @@ def init(title: str, author: str) -> None:
     print("\n".join(made) or "nothing to create")
 
 
+def heading(stem: str, title: str) -> str:
+    """The heading of a chapter everywhere it appears: `Chapter 2: Title`, numbered by file name."""
+    number = re.match(r"(\d+)-", stem)
+    return f"Chapter {int(number[1])}: {title}" if number else str(title)
+
+
 # --- check -------------------------------------------------------------------------
 
 def avoided() -> list[str]:
@@ -138,6 +144,10 @@ def check(names: list[str]) -> tuple[list[str], list[str]]:
             continue
         if not meta.get("title"):
             errors.append(f"{path.stem}: no title in the front matter")
+        elif number:
+            wanted = f"# {heading(path.stem, meta['title'])}"
+            if text.split("\n", 1)[0].strip() != wanted:
+                errors.append(f"{path.stem}: the text must start with the heading “{wanted}”")
         if not words(prose):
             errors.append(f"{path.stem}: has no text")
         for line, content in enumerate(text.splitlines(), 1):

@@ -1,8 +1,8 @@
 ---
-title: The Echo
+title: Chapter 1: The Echo
 source: docs/the-relay/01-the-echo.md
 ---
-Narrator: The Echo.
+Narrator: Chapter 1: The Echo.
 Narrator: The third run was the one that should have sent him to bed. Tove was asleep, and there was nobody else to send him.
 Narrator: Apart from the panel the cabin was dark, and the coolant ticked. The disc filled the window from side to side, a dim band round a dead star. Dele put the ping into a patch of it two light-minutes off and ate half a biscuit while he waited. Four minutes, out and back.
 Narrator: What came home was thin. Thin was fine, since dust is a poor mirror. Clean was the trouble. That laser was his, and he knew its faults the way you know a family car: a slight smear to the red, worse when the housing was cold. Dust in orbit is moving, so whatever it returned came home wider, with the smear buried somewhere inside. This had come back narrow as a wire, and no smear at all.

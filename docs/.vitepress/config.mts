@@ -25,6 +25,8 @@ export default defineConfig({
   cleanUrls: true,
   transformPageData(page) {
     if (/^the-relay\/\d+-/.test(page.relativePath)) page.frontmatter.byline = 'John T. Leonard'
+    const chapter = /^the-relay\/(\d+)-/.exec(page.relativePath)?.[1]
+    if (chapter) page.title = `Chapter ${Number(chapter)}: ${page.frontmatter.title}`
     page.frontmatter.recording = recording(page.relativePath)
     if (page.relativePath === 'the-relay/index.md') page.frontmatter.listen = 'Listen to the back cover'
   },
@@ -41,8 +43,8 @@ export default defineConfig({
       ] },
       { text: 'Sample book: The Relay', items: [
         { text: 'About this sample', link: '/the-relay/' },
-        { text: '1. The Echo', link: '/the-relay/01-the-echo' },
-        { text: '2. The World That Shouldn\'t Be There', link: '/the-relay/02-the-world-that-shouldnt-be-there' },
+        { text: 'Chapter 1: The Echo', link: '/the-relay/01-the-echo' },
+        { text: 'Chapter 2: The World That Shouldn\'t Be There', link: '/the-relay/02-the-world-that-shouldnt-be-there' },
       ] },
     ],
     outline: false,

@@ -67,6 +67,10 @@ An outline, chapter plan, voice samples or review findings are **never only past
 
 Then say in a line or two what it holds, and ask the question with `AskUserQuestion`. The question must make sense on its own.
 
+## Chapter headings
+
+Every chapter file starts with `# Chapter N: Title`, where N is the file's number, and `title:` in its front matter holds the title alone. The page, the menu, the contents list, the EPUB and PDF, and the recording all say `Chapter N: Title`. `book.py check` refuses a chapter whose heading differs.
+
 ## The author's name
 
 The author's name, from `book.yml`, is always on the cover, the title page and **at the top of every chapter**, on the site and in the EPUB and PDF.
