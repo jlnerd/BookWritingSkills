@@ -12,7 +12,7 @@ Produce two short files the author approves: the promise, and an outline that sk
 
 Follow `plan-through-questioning` from `aifactory-base`: rounds of questions through `AskUserQuestion`, recommended answer first. Read any notes, drafts or talks the author has before asking. Settle, in this order:
 
-1. **What it is**, in the author's own words. Ask this openly, not as options.
+1. **What it is**, in the author's own words. Offer a few starting directions as options and invite a typed answer.
 2. **The reader:** who picks it up, what they already know or love, and what has changed for them by the last page.
 3. **Why this author:** the experience, access or obsession that nobody else brings.
 4. **The spine:** the one claim the book argues, or the one question that keeps a reader turning pages.

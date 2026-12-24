@@ -30,6 +30,15 @@ One file for whatever this book must keep straight. Use only the sections it nee
 
 Update it in the same pull request as the chapter that changes it.
 
+## Asking the author
+
+**Every question to the author goes through `AskUserQuestion`, never as a list in chat.** This includes interviews, open-ended questions, approvals and sign-offs, and it overrides any base skill that allows an open question in chat.
+
+- Make an open question answerable: offer 2 to 4 concrete possibilities as options. The dialog already lets the author type their own answer, so say that typing is welcome.
+- Options are prompts to react to, never claims about the author. For personal material, include one such as "Nothing comes to mind, invent it".
+- Ask at most 4 questions per call, then follow up on the answers with another call.
+- Show long material, such as an outline or sample passages, in chat first, then ask about it with the tool.
+
 ## Rules for every skill
 
 1. **Never invent the author's life or views.** Experiences, opinions, results and credentials come from the author. A gap is a specific placeholder: `[Author: how did the first test fail?]`.

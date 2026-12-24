@@ -21,7 +21,7 @@ Ask 3 to 6 questions, the kind that bring out things only the author knows:
 - What must this chapter make the reader feel or be able to do?
 - For a story: what does each person in the scene want, and what are they hiding?
 
-Prefer open questions in chat, and follow up on the most interesting answer. Save the answers in the brief, in the author's own words.
+Ask them with `AskUserQuestion`, as [the book repo rules](../../references/book-repo.md) describe, never as a list in chat. Follow up on the most interesting answer. Save the answers in the brief, in the author's own words.
 
 **In a writing session started by `book-wayfinder`, never ask.** The interview and plan are already in the brief. Leave a specific placeholder for anything missing.
 
