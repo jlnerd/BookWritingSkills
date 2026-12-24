@@ -42,6 +42,7 @@ export default defineConfig({
       { text: 'Sample book: The Relay', items: [
         { text: 'About this sample', link: '/the-relay/' },
         { text: '1. The Echo', link: '/the-relay/01-the-echo' },
+        { text: '2. The World That Shouldn\'t Be There', link: '/the-relay/02-the-world-that-shouldnt-be-there' },
       ] },
     ],
     outline: false,

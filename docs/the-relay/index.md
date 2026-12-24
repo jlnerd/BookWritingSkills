@@ -9,7 +9,7 @@ title: The Relay
 ## Chapters
 
 1. [The Echo](./01-the-echo): signed off
-2. The World That Shouldn't Be There: not yet written
+2. [The World That Shouldn't Be There](./02-the-world-that-shouldnt-be-there): waiting for the author's sign-off
 3. The Reply: not yet written
 
 ## About this sample
