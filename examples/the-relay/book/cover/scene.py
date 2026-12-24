@@ -7,11 +7,27 @@ look((0, -11, 1.5), (0, 2, -.3), 40, 0.35, (-.2, -2.6, -.5))
 hero = inst(crystal_mesh(5, glass, 6), (-.2, -2.6, -.6), 1.6, Euler((.3, -.55, .25)))
 for k in range(16):
     sphere('inc', R.uniform(.003, .008), emit('inc', (.7, .85, 1), R.uniform(2, 8)), Vector((-.2, -2.6, -.6)) + Vector((R.gauss(0, .14), R.gauss(0, .1), R.gauss(0, .35))), 2)
-for k in range(-13, 14):  # the strata that make it a mirror: thin seams of light inside the stone
+def seam(color, opacity, strength):
+    m = bpy.data.materials.new('seam'); t, new, link = nodes(m)
+    tr = new('ShaderNodeBsdfTransparent'); e = new('ShaderNodeEmission'); mix = new('ShaderNodeMixShader')
+    e.inputs[0].default_value = (*color, 1); e.inputs[1].default_value = strength
+    mix.inputs[0].default_value = opacity; o = new('ShaderNodeOutputMaterial')
+    link(tr.outputs[0], mix.inputs[1]); link(e.outputs[0], mix.inputs[2]); link(mix.outputs[0], o.inputs[0])
+    return m
+
+z = -.66
+while z < .66:  # strata: faint planes, unevenly spaced, red where the beam gets in
+    near = math.exp(-((z + .05) / .22) ** 2)
+    color = (.4 + .6 * near, .68 - .45 * near, 1 - .82 * near)
+    bm = bmesh.new(); bmesh.ops.create_circle(bm, cap_ends=True, segments=6, radius=R.uniform(.27, .33))
+    o = add(bpy.data.objects.new('layer', mesh_obj('layer', bm, seam(color, R.uniform(.05, .2) + .08 * near, R.uniform(.5, 1.3)))))
+    o.parent = hero; o.location = (0, 0, z); o.scale = (1, .66, 1)
+    z += R.uniform(.035, .085)
+for z in (-.5, -.37, -.19, -.11, .07, .2, .25, .43, .55):  # a few seams catch the starlight
     bm = bmesh.new()
-    bmesh.ops.create_cone(bm, cap_ends=False, segments=6, radius1=.33, radius2=.33, depth=.007)
-    o = add(bpy.data.objects.new('layer', mesh_obj('layer', bm, emit('lay', (.45, .72, 1), .3 + 2.2 * abs(math.sin(k * 1.9)) ** 6))))
-    o.parent = hero; o.location = (0, 0, k * .048); o.scale = (1, .66, 1)
+    bmesh.ops.create_cone(bm, cap_ends=False, segments=6, radius1=.315, radius2=.315, depth=.0045)
+    o = add(bpy.data.objects.new('edge', mesh_obj('edge', bm, seam((.62, .82, 1), R.uniform(.25, .6), 1.5))))
+    o.parent = hero; o.location = (0, 0, z); o.scale = (1, .66, 1)
 for _ in range(14000):
     a = R.uniform(0, 6.283); rr = R.triangular(3.2, 30, 8)
     p = Vector((2.0 + rr * math.cos(a), 14 + rr * math.sin(a), -1.6 + R.gauss(0, .32) + .06 * rr * math.cos(a)))

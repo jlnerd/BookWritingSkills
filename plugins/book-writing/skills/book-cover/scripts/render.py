@@ -63,6 +63,7 @@ def main() -> None:
     c = sc.cycles
     c.samples, c.use_denoising, c.adaptive_threshold = a.samples, True, 0.02
     c.max_bounces, c.transmission_bounces, c.volume_bounces, c.sample_clamp_indirect = 10, 10, 0, 8
+    c.transparent_max_bounces = 64  # stacked translucent layers
     sc.render.resolution_x, sc.render.resolution_y = a.width, a.width * 3 // 2
     sc.view_settings.view_transform = "AgX"
     sc.view_settings.look = "AgX - Medium High Contrast"
