@@ -37,16 +37,18 @@
 
 ## Facts set in chapter 2
 
-- The fat planet farther out takes up the energy. Each pass changes the little world's orbit by a hair; the move inward took millions of years. No pass count.
-- The world cannot have formed where it is: the star's giant phase would have swallowed it.
-- The rock is kept on course by light from the disc, a few centimeters a second, about a year before each pass. That push is due now.
-- Without it, the pass in fourteen months (chapter 1's near miss) is close enough to throw the **rock** off for good. The world's orbit hardly changes.
-- Patches of the disc hold different spacings. Dele's patch was already listening in his color.
-- The disc took Dele's pulse for someone like itself, still holds it, and is turning toward him. He has capped his laser.
+- The world cannot have formed where it is, and its orbit is round.
+- Each pass lowers the little world by a hair; the giant planet farther out takes up the difference. Tove's replay covers millions of years. No pass count.
+- The replay works only with a shove of a few centimeters a second on the rock, fourteen months before each pass. Without it there are only two passes.
+- That shove is due now. Nothing lights the rock; the disc is brightening round Dele's first target, facing the ship.
+- Without the shove the rock still misses, then leaves on a line that misses the giant planet.
+- Dele's first pulses are still coming back. He has capped the laser.
+
+**What the crew believes:** nothing is settled. Dele has asked whether the disc was distracted by his pulse; Ruth rejects it; Tove cares only that the light is in the wrong place. The thinker's intent is known to the reader alone.
 
 ## Promises
 
 - The rock on an aimed path (chapter 1), explained in 2, resolved in 3.
 - The one spare pulse (chapter 1), spent in 3.
 - The disc holds whatever it is given (chapter 2): how a pulse can carry the correction in 3.
-- Dele's second pulse, worked out and not sent (chapter 2).
+- Dele's second pulse, three lengthening gaps, worked out and not sent (chapter 2).

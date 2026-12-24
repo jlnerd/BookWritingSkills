@@ -67,6 +67,10 @@ An outline, chapter plan, voice samples or review findings are **never only past
 
 Then say in a line or two what it holds, and ask the question with `AskUserQuestion`. The question must make sense on its own.
 
+## What a character knows
+
+A character knows only what they have seen, heard or could work out by then. The author and the reader may know more. Before anyone reaches a strange conclusion, show the evidence and have them try what a sensible person would try first, and let someone doubt it. A line that assumes the premise ("who is doing that?" before anything suggests anyone is) is a fault, even as a figure of speech. Connecting a stray line must never give a character new knowledge.
+
 ## Chapter headings
 
 Every chapter file starts with `# Chapter N: Title`, where N is the file's number, and `title:` in its front matter holds the title alone. The page, the menu, the contents list, the EPUB and PDF, and the recording all say `Chapter N: Title`. `book.py check` refuses a chapter whose heading differs.

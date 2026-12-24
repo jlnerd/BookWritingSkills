@@ -63,7 +63,8 @@ Then revise it, big things first, using [prose and revision](../../references/cr
 3. Is the real opening on page two? Did the chapter end before the last lines?
 4. Delete sentences that state the theme. Check the other habits of the story in [AI habits](../../references/craft/ai-habits.md).
 5. **Connection pass:** for every remark, memory and aside, name what prompts it and what picks it up, by [the connected-lines rule](../../references/book-repo.md). Connect or cut the ones that have neither. Invented details are the usual offenders.
-6. Sentences last.
+6. **Knowledge pass:** read each line of speech and thought as the character, with only what they have seen by then, by [what a character knows](../../references/book-repo.md). Rewrite any that assume what the author knows.
+7. Sentences last.
 
 Save it in `chapters/`, starting with the heading `# Chapter N: Title` ([chapter headings](../../references/book-repo.md)), with title, number and status in the frontmatter, and update `reference.md`.
 

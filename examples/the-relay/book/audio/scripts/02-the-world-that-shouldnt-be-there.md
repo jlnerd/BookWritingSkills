@@ -3,77 +3,92 @@ title: Chapter 2: The World That Shouldn't Be There
 source: docs/the-relay/02-the-world-that-shouldnt-be-there.md
 ---
 Narrator: Chapter 2: The World That Shouldn't Be There.
-Ruth: I looked up your little world,
-Narrator: said Ruth.
-Ruth: It can't have formed there. When that star swelled up, the little world would have been inside it.
-Narrator: In the window the bright place was still growing. Dele made himself turn away from it.
-Tove: So watch the circle,
+Dele: It's still getting brighter,
+Narrator: said Dele.
+Tove: Then it'll be there in ten minutes,
 Narrator: said Tove.
-Tove: Not the rock. You keep watching the rock.
-Narrator: On her screen the world's orbit was a blue circle, and far outside it ran the fat planet, out past everything else.
-Tove: This is the last pass, a hundred years back, run backward. It crosses just behind the world, close.
-Dele: And?
-Tove: And the world gets a hair back.
-Narrator: She pointed with her spoon. The blue circle had widened by less than the width of the line that drew it.
-Tove: Forward, it lost that. The rock took it and carried it off to the big one.
+Tove: Look at this first.
+Narrator: On her screen she had the little world, the one the rock was going to miss.
+Ruth: It can't have formed there,
+Narrator: said Ruth, who had been looking it up.
+Ruth: When that star swelled, anywhere that close was inside it.
+Tove: So it moved in.
+Dele: Thrown? By that big planet farther out?
+Narrator: said Dele.
+Tove: Thrown things go round long and thin. That's round as a plate.
+Narrator: Tove drew its orbit, a blue circle.
+Tove: Watch the circle. Not the rock. Every time the rock goes by, the world drops in a hair, and the rock hands the difference to the giant planet farther out. Run it backward and the world gets the hair back.
 Dele: That's nothing,
 Narrator: said Dele.
-Narrator: She set it to keep running back, pass after pass, and put the spoon down. The three of them watched the rock go round. It was some time before anyone noticed that the circle was getting bigger. It crept out past the inner shards, past the ship, out to where the star was a white point and water would be as hard as granite.
-Ruth: How long is that?
+Narrator: Then she set it running backward, pass after pass. On the third the rock sailed wide and never came near again. Tove typed one number and started over. This time the passes kept coming, and the three of them watched the rock go round. It was some time before anyone noticed that the circle was getting bigger. It crept out past the inner shards, past the ship, out to where the star was a white point and water would be as hard as granite. The date in the corner, counting back, had run out of room. Out there was where the world had started.
+Ruth: I can't picture anything that slow,
 Narrator: said Ruth.
-Tove: At a hair a century? Millions of years,
-Narrator: said Tove.
-Tove: I stopped it there.
-Ruth: Who's got that kind of patience?
-Narrator: said Ruth.
-Narrator: Tove watched the circle go round.
-Tove: My grandfather. He had a lemon tree in a pot, and he walked it round the yard after the sun.
-Dele: For millions of years?
+Narrator: Tove didn't look away from the screen.
+Tove: My grandfather had a lemon tree in a pot, and he walked it round the yard after the sun. A bit at a time. You never saw it move.
+Dele: Nobody's carrying that round a yard,
 Narrator: said Dele.
-Tove: For one tree,
-Narrator: she said.
-Narrator: Dele looked for something duller.
-Dele: Resonance,
-Narrator: he said.
-Dele: Things fall into step.
-Tove: Not for that long, all one way. Run it back the way it's flying now and it loses the world in two passes. If something bends it about a year out, every time round, a few centimeters a second, they go on meeting. It's the only way I can get the world out to where it started.
-Narrator: Dele went over the rock in his mind for a tank, a vent, a patch of ice. It had nothing on it to burn.
-Narrator: At the bench Ruth had two more shards, from the far side of the ship, and was laying their traces under the first. Three combs, no two with teeth at the same spacing.
-Narrator: The word had been bothering him.
-Dele: So it isn't a mind,
-Narrator: said Dele.
-Dele: It's junk. It grows every which way, and one patch happened to suit me.
-Ruth: It's got every which way.
-Narrator: She ran her pen down all three.
-Ruth: That's from one scoop. Your patch had them lined up. It was already listening there.
-Narrator: He saw where she was going and got there first, because he wanted it to be somewhere else.
-Dele: For any color.
-Dele: It answered me,
-Narrator: he said.
-Dele: First time.
-Ruth: It didn't answer you,
+Tove: No,
+Narrator: she said, and went on watching it.
+Dele: What did you type?
+Tove: A shove. On the rock, fourteen months before each pass, a few centimeters a second. Same every time.
+Dele: So you told it the answer. Off a few weeks' tracking.
+Tove: I told it one number. The tracking can't date the passes. It can tell me that without the number there are only two, and then the rock never comes back.
+Dele: Outgassing.
+Tove: With what?
+Narrator: He went over the rock in his mind for a vent or a patch of ice. It had nothing on it to boil.
+Ruth: Something we haven't seen, pulling on it?
 Narrator: said Ruth.
-Ruth: I think it took you for someone like itself. It's still got your pulse, going round.
-Narrator: A second pulse was already nearly worked out in his head, with gaps no star would leave.
+Tove: It'd pull on us. I'd have been correcting for it since we got here.
+Dele: Sunlight,
+Narrator: said Dele.
+Tove: From that? On something that size?
+Narrator: Ruth nodded at the window.
+Ruth: From that, then.
+Narrator: Tove looked at the bright place a long moment.
+Tove: Right up beside the rock, for a few weeks? It could.
+Narrator: At the bench Ruth had two more shards, swept up on other days, and was laying their traces under the first. There were three combs now, no two with teeth at the same spacing. Only the first matched his laser.
+Dele: So mine's a fluke,
+Narrator: said Dele, hopeful.
+Ruth: Or each one matches whatever light there is where it grew. That's three. I wouldn't hang a coat on three.
+Narrator: In the log he wrote fluke anyway, and felt better.
 Thinker: A new one, near. A single color. All that can turn, turns, and waits.
-Ruth: When does your bend come?
+Narrator: The number was still up when Ruth came over from the bench.
+Ruth: When's the next shove?
+Tove: Fourteen months before the pass.
+Narrator: Tove counted it off on the screen, though they could all do it.
+Tove: If it's real? Now.
+Ruth: Then look. If it's light, you'll see it.
+Narrator: For an answer Tove gave the rock everything the ship had, and Dele ran the gain up for her until the noise crawled. There was no lit patch beside it, no jet, no puff of dust. Out along its bearing the disc was as dim as he had ever seen it. All the brightness was on the near side, facing the ship, slowly thickening round the spot where he had pointed first. His first pulses were still coming back from there, faint and clean.
+Ruth: Those should have stopped,
 Narrator: said Ruth.
-Tove: Now,
-Narrator: said Tove.
-Ruth: There's only the disc out there,
+Ruth: You've lit it up and it's glowing?
+Dele: Off a few pings? Hours later, and climbing?
+Narrator: With her number taken out, Tove ran the rock forward, once. On the screen the two marks passed close. The world's circle hardly stirred, and for a second Dele thought that was good news. Then the rock came out on a new line that missed the big planet altogether.
+Tove: Without the big one it never gets back to the little world,
+Narrator: she said.
+Tove: Millions of years of this, if I've got it right, and it stops the week we turn up.
+Narrator: It would have been easy to leave it there. It was after six, and he was very tired.
+Dele: What if that's the shove?
+Narrator: He didn't point.
+Dele: All that. Only it's over here, because something over here got its attention.
+Ruth: Its,
 Narrator: said Ruth.
-Ruth: Light could do that. Maybe. If I'm not making it up.
-Tove: All of that disc? It could,
-Narrator: said Tove.
-Narrator: Dele knew where all of that disc was. The brightness had gathered on the near side, facing the ship, and was slowly thickening. Out along the rock's bearing the band was as dim as he had ever seen it.
-Dele: The rock still misses,
+Dele: The disc. I don't know. I shone a light at it.
+Ruth: I grow those things, Dele. You can't get a crystal to look round.
+Dele: No,
 Narrator: he said.
-Dele: You told us.
-Tove: I told you by how much. I didn't know it was meant to miss by more.
-Narrator: She ran it forward, once. On the screen the two marks touched. The blue circle hardly stirred, and for a second Dele thought that was good news. Then the rock came out on a new line, long and nearly straight, and Tove let it run until it was off the edge.
-Tove: That's the last time,
+Dele: Probably not.
+Tove: I don't care if it's fairies,
 Narrator: said Tove.
-Narrator: He waited for one of them to say whose fault it was. Ruth was labeling the new cases. On the screen the rock left twice more. Then the power budget was open, and under her nail was one line: the single shot they could spend and still get home. Neither of them asked her about it.
-Ruth: It'll be waiting for your next one,
+Tove: That light is here. It needs to be out by the rock.
+Narrator: In front of her the power budget was open. Under her nail was one line, the single shot they could spend and still get home.
+Dele: You said that stays there,
+Narrator: said Dele.
+Tove: I did.
+Narrator: Her finger didn't move.
+Narrator: In his head a second pulse was half worked out already, three gaps, each longer than the last. A mirror could blur them. But if a fourth came back, longer again, something had been counting. He found he had no wish at all to try.
+Narrator: The laser was still on standby at the port, the housing warm, ready in under a second. Dele had made the cap himself, out of the lid of a sample jar, and had never been sure of the thread.
+Ruth: What's that for?
 Narrator: said Ruth.
-Narrator: At the port the laser was on standby, the housing warm, ready in under a second. Dele had made the cap himself, out of the lid of a sample jar, and had never been sure of the thread. He fitted it with both hands and turned it until it stopped. It didn't click.
+Dele: Dust,
+Narrator: he said, and turned it until it stopped.
