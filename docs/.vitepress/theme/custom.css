@@ -7,3 +7,6 @@
 .player select { min-height: 32px; padding: 0 8px; border: 1px solid var(--vp-c-divider); border-radius: 6px; font-size: 16px; background: var(--vp-c-bg); }
 .player a { color: var(--vp-c-brand-1); text-decoration: underline; }
 
+.byline { margin: 0 0 12px; color: var(--vp-c-text-2); font-style: italic; }
+.cover { max-width: 280px; border-radius: 4px; }
+.vp-doc img.cover { max-width: min(100%, 360px); margin: 0 auto 24px; display: block; }

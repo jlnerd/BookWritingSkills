@@ -4,6 +4,7 @@
 | --- | --- |
 | `book-wayfinder` | Runs the book as a map of maps, one chapter at a time. |
 | `book-plan` | Interviews you, then writes the promise, arcs and outline. |
+| `book-cover` | Draws original cover art and the title page. |
 | `book-voice` | Finds the style by comparing samples. |
 | `write-chapter` | Interview, research, draft, review, publish. |
 | `review-chapter` | A repetition check and an Opus line editor, then independent reviewers for voice, reader, and truth and consistency. |

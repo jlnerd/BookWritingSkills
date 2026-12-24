@@ -22,6 +22,7 @@ export default defineConfig({
   description: 'Claude Code skills for writing a book with you, one chapter at a time.',
   cleanUrls: true,
   transformPageData(page) {
+    if (/^the-relay\/\d+-/.test(page.relativePath)) page.frontmatter.byline = 'John T. Leonard'
     page.frontmatter.recording = recording(page.relativePath)
   },
   themeConfig: {

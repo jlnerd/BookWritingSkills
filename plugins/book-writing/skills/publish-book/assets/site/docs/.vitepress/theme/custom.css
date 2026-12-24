@@ -6,6 +6,7 @@
 .vp-doc > div > :is(p, ul, ol, blockquote) { max-width: 65ch; }
 @media (max-width: 640px) { .vp-doc { font-size: 18px; } }
 
+.byline { margin: 0 0 12px; color: var(--vp-c-text-2); font-style: italic; }
 .draft, .player { margin: 0 0 20px; font-size: 14px; color: var(--vp-c-text-2); }
 .player { padding: 14px 16px; border-radius: 8px; background: var(--vp-c-bg-soft); }
 .player figcaption { margin-bottom: 8px; font-weight: 600; color: var(--vp-c-text-1); }

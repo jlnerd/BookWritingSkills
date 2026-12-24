@@ -55,6 +55,7 @@ When the user asked only for a review, stop here and report the most important f
 Read `all` in order, then check what no single chapter shows:
 
 - Is the promise kept?
+- Does the back cover still describe this book, without spoiling it?
 - Does anything sag, repeat or arrive too late?
 - Does every setup in `reference.md` pay off?
 - Does the voice in the last chapter match the first?

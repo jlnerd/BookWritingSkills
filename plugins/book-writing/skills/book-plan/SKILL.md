@@ -49,3 +49,7 @@ Don't plan scenes, sections or examples yet. Give the next two or three chapters
 ## 4. Approve and save
 
 Show the promise, the arcs and the outline as an HTML page (see [the book repo rules](../../references/book-repo.md)), name the weakest chapter, and ask for approval. **Don't continue without it.** Then save `book.yml`, `plan/promise.md` and `plan/outline.md`, and start `reference.md` with what is already fixed.
+
+## 5. Draft the back cover
+
+With the premise approved, write the back cover on `docs/index.md`, following [the book repo rules](../../references/book-repo.md). Have it reviewed by an Opus sub-agent as those rules say, then show it as an HTML page and get the author's approval before it is published. Then suggest `book-cover`.

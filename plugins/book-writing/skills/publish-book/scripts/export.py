@@ -43,6 +43,7 @@ nav a::after { content: leader(' . ') target-counter(attr(href), page); }
 nav .part { margin-top: 1em; font-weight: bold; }
 .chapter { break-before: right; }
 .chapter > h1 { font-size: 20pt; line-height: 1.2; margin: 1.1in 0 .5in; string-set: none; }
+.chapter > .byline { font-style: italic; text-indent: 0; margin: -.35in 0 .4in; }
 .chapter > .part { margin: 0; font-size: 10pt; }
 h1, h2, h3 { break-after: avoid; hyphens: none; }
 p { margin: 0; text-align: justify; orphans: 2; widows: 2; }
@@ -86,7 +87,7 @@ def epub(cover: Path | None) -> Path:
             parts.append(f"# {last}")
         text = without_title(text, meta["title"])
         text = re.sub(r"^(#{2,5}) ", r"#\1 " if last else r"\1 ", text, flags=re.M)
-        parts.append(f"{'##' if last else '#'} {meta['title']}\n\n{text}")
+        parts.append(f"{'##' if last else '#'} {meta['title']}\n\n*by {info['author']}*\n\n{text}")
     data = {k: info[k] for k in ("title", "author", "description") if info.get(k)}
     data["lang"] = info.get("language", "en")
     if info.get("isbn"):
@@ -95,6 +96,8 @@ def epub(cover: Path | None) -> Path:
     target = OUT / "book.epub"
     options = ["-t", "epub3", "-o", str(target), "--toc", "--toc-depth=2",
                f"--split-level={2 if last else 1}", f"--resource-path={CHAPTERS}:docs/public"]
+    default = Path("docs/public/cover.jpg")
+    cover = cover or (default if default.exists() else None)
     if cover:
         options.append(f"--epub-cover-image={cover}")
     pandoc(header + "\n\n".join(parts), *options)
@@ -124,7 +127,7 @@ def pdf(size: str) -> Path:
         contents.append(f'<li><a href="#c-{stem}">{title}</a></li>')
         label = f'<p class="part">{part}</p>' if part and part != last else ""
         prose = pandoc(without_title(text, meta["title"]), "-t", "html5", f"--id-prefix={stem}-")
-        pages.append(f'<section class="chapter" id="c-{stem}">{label}<h1>{title}</h1>{prose}</section>')
+        pages.append(f'<section class="chapter" id="c-{stem}">{label}<h1>{title}</h1><p class="byline">by {html.escape(info["author"])}</p>{prose}</section>')
         last = part
     page = (f'<!doctype html><html lang="{info.get("language", "en")}"><head><meta charset="utf-8">'
             f'<title>{html.escape(info["title"])}</title><meta name="author" '
