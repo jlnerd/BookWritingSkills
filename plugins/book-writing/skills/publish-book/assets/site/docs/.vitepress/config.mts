@@ -32,11 +32,11 @@ function sidebar() {
 }
 
 // A recording made from an earlier version of the text is labelled, never hidden.
-function recording(name: string) {
+function recording(name: string, source = join(docs, 'chapters', `${name}.md`)) {
   const at = join(docs, 'public/audio', name)
-  if (!existsSync(`${at}.mp3`) || !existsSync(`${at}.json`)) return undefined
+  if (!existsSync(`${at}.mp3`) || !existsSync(`${at}.json`) || !existsSync(source)) return undefined
   const made = JSON.parse(readFileSync(`${at}.json`, 'utf8'))
-  const { body } = split(join(docs, 'chapters', `${name}.md`))
+  const { body } = split(source)
   return { src: `/audio/${name}`, current: made.text_sha256 === createHash('sha256').update(body).digest('hex') }
 }
 
@@ -58,6 +58,10 @@ export default defineConfig({
     const name = /^chapters\/(.+)\.md$/.exec(page.relativePath)?.[1]
     if (name) page.frontmatter.byline = book.author
     if (name) page.frontmatter.recording = recording(name)
+    if (page.relativePath === 'index.md') {
+      page.frontmatter.recording = recording('back-cover', join(docs, '../book/back-cover.md'))
+      page.frontmatter.listen = 'Listen to the back cover'
+    }
   },
   themeConfig: {
     draft,

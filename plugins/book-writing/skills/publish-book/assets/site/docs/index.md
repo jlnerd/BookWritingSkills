@@ -3,10 +3,6 @@ sidebar: false
 aside: false
 ---
 
-# {{ $site.title }}
-
-by {{ $theme.author }}
-
-{{ $site.description }}
+<!--@include: ../book/back-cover.md-->
 
 <Contents />

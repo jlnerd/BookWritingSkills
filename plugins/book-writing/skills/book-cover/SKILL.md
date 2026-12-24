@@ -44,5 +44,5 @@ Show the three in an HTML page, large enough to judge, then ask with `AskUserQue
 
 - Keep the chosen scene (or prompt) in `book/cover/`, so it can be redrawn when the title changes.
 - Run `cover.py` with `--out docs/public/cover`, then save the PNG as `docs/public/cover.jpg` (quality about 88) and publish only the JPEG. The PNG is large, and the SVG needs the bundled font installed.
-- **Title page:** put the cover at the top of `docs/index.md`, above the title, "by <author>" and the back cover.
+- **Title page:** put the cover at the top of `docs/index.md`, above the included back cover (which carries the title and "by <author>").
 - The EPUB uses `docs/public/cover.jpg` as its cover.

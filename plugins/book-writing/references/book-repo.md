@@ -5,7 +5,8 @@ Every skill in this plugin reads and writes these files. Each chapter is written
 The reading site and chapters live in `docs/`; the working files live in `book/`. Skills that name `plan/`, `voice.md`, `reference.md`, `briefs/`, `reviews/` or `audio/` mean the copy under `book/`, and `chapters/` means `docs/chapters/`.
 
 ```
-docs/index.md         # the book's home page: the back cover
+docs/index.md         # the title page: cover, back cover, contents, and its player
+book/back-cover.md    # title, "by <author>" and the back cover; the title page includes it and it is read aloud
 book.yml              # title, author, kind, reader, site address, formats, draft or final, chapters signed off
 plan/promise.md       # what the book promises its reader; approved by the author
 plan/outline.md       # the main arcs, then a short sketch of each chapter; updated after every sign-off
@@ -22,7 +23,9 @@ audio/scripts/NN.md   # narration script for one chapter
 
 ## The back cover
 
-The home page hooks a reader the way the back of a printed book does.
+The title page hooks a reader the way the back of a printed book does. Its text lives in `book/back-cover.md`, and `docs/index.md` includes it.
+
+**The title page is read aloud, like every chapter.** Once the author approves the text, record it with `audiobook` in the narrator's voice, publish it, and check that the player at the top of the live page plays. Re-record after every change. This is automatic: don't wait to be asked.
 
 - **100 to 200 words**, in the book's voice: the situation, what is at stake, and the question that makes someone start chapter 1.
 - **No spoilers.** Give away nothing past the first real turn, and never the ending.

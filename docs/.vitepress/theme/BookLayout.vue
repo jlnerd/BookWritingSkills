@@ -16,7 +16,7 @@ watch([speed, audio], () => { if (audio.value) audio.value.playbackRate = speed.
       <p v-if="frontmatter.byline" class="byline">by {{ frontmatter.byline }}</p>
       <p v-if="theme.draft || frontmatter.draft" class="draft">Draft, written by Claude from the author's choices and not yet signed off.</p>
       <figure v-if="recording" class="player">
-        <figcaption>{{ recording.current ? 'Listen to this chapter' : 'Listen (recorded from an earlier version)' }}</figcaption>
+        <figcaption>{{ recording.current ? (frontmatter.listen || 'Listen to this chapter') : 'Listen (recorded from an earlier version)' }}</figcaption>
         <audio ref="audio" :key="recording.src" controls preload="metadata" :src="withBase(`${recording.src}.mp3`)" />
         <div class="row">
           <label>Speed
