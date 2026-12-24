@@ -36,7 +36,7 @@ Write a short plan: the opening, each section or scene with its purpose, the tur
 - **A scene** needs someone who wants something, something in the way, and a change by the end. Choose whose eyes we see it through.
 - **An explanation** needs a question the reader already cares about, a concrete example before the general rule, and one good analogy whose limits you admit.
 
-Show the author the plan and agree it before drafting. Save it in the brief. If the interview shows the outline is wrong for this chapter, say so now.
+Show the author the plan as an HTML page, as [the book repo rules](../../references/book-repo.md) describe, and agree it before drafting. Save it in the brief. If the interview shows the outline is wrong for this chapter, say so now.
 
 ## 4. Draft
 

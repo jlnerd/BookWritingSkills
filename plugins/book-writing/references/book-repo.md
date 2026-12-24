@@ -37,7 +37,17 @@ Update it in the same pull request as the chapter that changes it.
 - Make an open question answerable: offer 2 to 4 concrete possibilities as options. The dialog already lets the author type their own answer, so say that typing is welcome.
 - Options are prompts to react to, never claims about the author. For personal material, include one such as "Nothing comes to mind, invent it".
 - Ask at most 4 questions per call, then follow up on the answers with another call.
-- Show long material, such as an outline or sample passages, in chat first, then ask about it with the tool.
+- Anything the author has to read before answering goes in an HTML file first (see below), then ask about it with the tool.
+
+## Showing the author something to review
+
+An outline, chapter plan, voice samples or review findings are **never only pasted into chat**. Make each one a single self-contained HTML page the author can click and open:
+
+- inline CSS, no network requests, readable on a phone in light and dark;
+- written outside the repository, in the scratchpad, since it is a view of files that already exist;
+- delivered with `SendUserFile` (`display: render`). If that tool is not available, give a private artifact link, or the file's full path.
+
+Then say in a line or two what it holds, and ask the question with `AskUserQuestion`. The question must make sense on its own.
 
 ## Rules for every skill
 

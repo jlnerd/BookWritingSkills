@@ -34,6 +34,7 @@ For genres, note what readers expect and which clichés are worn out.
 
 1. Pick one passage from the outline that the book really needs, 150 to 250 words.
 2. Write it three ways that differ in more than word choice. Give each a plain label and one line on the idea behind it.
+   Show the three in an HTML page, as [the book repo rules](../../references/book-repo.md) describe.
 3. Ask which is closest, then what to keep, lose or borrow from the others.
 4. Repeat with a new round until the author says it feels right. Change one or two things per round.
 5. **Test the winner on a different kind of passage**, such as a hard explanation or a tense scene. A voice that works only once isn't settled.
