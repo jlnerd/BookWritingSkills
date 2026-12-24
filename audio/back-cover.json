@@ -1,0 +1,9 @@
+{
+  "title": "The Relay",
+  "source": "examples/the-relay/book/back-cover.md",
+  "script": "back-cover.md",
+  "seconds": 55.9,
+  "text_sha256": "6d66e677a97b969572082f173a5a8e0a32241665dc496323163c88b869323551",
+  "script_sha256": "7fb4b13534244d0ef8eb1faf0967f108ec6314b37acaf28184dc1fa72fe8aa8f",
+  "cast_sha256": "387875fbacfc79c347f7f220a9a0208c3879bdc9b8513c0e7c9a803f5e6ab836"
+}
