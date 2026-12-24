@@ -5,7 +5,7 @@ target_words: 850
 
 # The World That Shouldn't Be There
 
-"It can't have formed there," said Ruth. "When that star swelled up, the little world would have been inside it."
+"I looked up your little world," said Ruth. "It can't have formed there. When that star swelled up, the little world would have been inside it."
 
 In the window the bright place was still growing. Dele made himself turn away from it.
 
@@ -17,15 +17,19 @@ In the window the bright place was still growing. Dele made himself turn away fr
 
 "That's nothing," said Dele.
 
-She set it to keep running back, pass after pass, and put the spoon down. The three of them watched the rock go round. The port still needed checking. It was some time before anyone noticed that the circle was getting bigger. It crept out past the inner shards, past the ship, out to where the star was a white point and water would be as hard as granite.
+She set it to keep running back, pass after pass, and put the spoon down. The three of them watched the rock go round. It was some time before anyone noticed that the circle was getting bigger. It crept out past the inner shards, past the ship, out to where the star was a white point and water would be as hard as granite.
 
 "How long is that?" said Ruth.
 
 "At a hair a century? Millions of years," said Tove. "I stopped it there."
 
-Nobody asked her to start it again.
+"Who's got that kind of patience?" said Ruth.
 
-"My grandfather had a lemon tree in a pot," she said. "He walked it round the yard after the sun."
+Tove watched the circle go round. "My grandfather. He had a lemon tree in a pot, and he walked it round the yard after the sun."
+
+"For millions of years?" said Dele.
+
+"For one tree," she said.
 
 Dele looked for something duller. "Resonance," he said. "Things fall into step."
 
@@ -35,7 +39,7 @@ Dele went over the rock in his mind for a tank, a vent, a patch of ice. It had n
 
 At the bench Ruth had two more shards, from the far side of the ship, and was laying their traces under the first. Three combs, no two with teeth at the same spacing.
 
-"So it isn't a mind," said Dele. "It's junk. It grows every which way, and one patch happened to suit me."
+The word had been bothering him. "So it isn't a mind," said Dele. "It's junk. It grows every which way, and one patch happened to suit me."
 
 "It's got every which way." She ran her pen down all three. "That's from one scoop. Your patch had them lined up. It was already listening there."
 
@@ -45,7 +49,7 @@ He saw where she was going and got there first, because he wanted it to be somew
 
 "It didn't answer you," said Ruth. "I think it took you for someone like itself. It's still got your pulse, going round."
 
-The second one was nearly worked out, in his head, with gaps no star would leave.
+A second pulse was already nearly worked out in his head, with gaps no star would leave.
 
 ·
 
@@ -67,8 +71,8 @@ Dele knew where all of that disc was. The brightness had gathered on the near si
 
 "That's the last time," said Tove.
 
-He waited for one of them to say whose fault it was. Ruth was labeling the new cases. The power budget was open again, and under Tove's nail was one line: the single shot they could spend and still get home.
+He waited for one of them to say whose fault it was. Ruth was labeling the new cases. On the screen the rock left twice more. Then the power budget was open, and under her nail was one line: the single shot they could spend and still get home. Neither of them asked her about it.
 
-"It'll be waiting for the next one," said Ruth.
+"It'll be waiting for your next one," said Ruth.
 
 At the port the laser was on standby, the housing warm, ready in under a second. Dele had made the cap himself, out of the lid of a sample jar, and had never been sure of the thread. He fitted it with both hands and turned it until it stopped. It didn't click.
