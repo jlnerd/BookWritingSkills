@@ -23,7 +23,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from book import BOOK, CHAPTERS, BookError, report, run, settings, split  # noqa: E402
+from book import BOOK, CHAPTERS, BookError, heading, report, run, settings, split  # noqa: E402
 
 OUT = BOOK / "export"
 PRINT = """
@@ -81,13 +81,14 @@ def pandoc(text: str, *options: str) -> str:
 def epub(cover: Path | None) -> Path:
     info, chapters = ready()
     parts, last = [], None
-    for _, meta, text in chapters:
+    for stem, meta, text in chapters:
         if meta.get("part") and meta["part"] != last:
             last = meta["part"]
             parts.append(f"# {last}")
-        text = without_title(text, meta["title"])
+        title = heading(stem, meta["title"])
+        text = without_title(text, title)
         text = re.sub(r"^(#{2,5}) ", r"#\1 " if last else r"\1 ", text, flags=re.M)
-        parts.append(f"{'##' if last else '#'} {meta['title']}\n\n*by {info['author']}*\n\n{text}")
+        parts.append(f"{'##' if last else '#'} {title}\n\n*by {info['author']}*\n\n{text}")
     data = {k: info[k] for k in ("title", "author", "description") if info.get(k)}
     data["lang"] = info.get("language", "en")
     if info.get("isbn"):
@@ -121,12 +122,13 @@ def pdf(size: str) -> Path:
 
     contents, pages, last = [], [], None
     for stem, meta, text in chapters:
-        title, part = html.escape(meta["title"]), html.escape(str(meta.get("part") or ""))
+        label_text = heading(stem, meta["title"])
+        title, part = html.escape(label_text), html.escape(str(meta.get("part") or ""))
         if part and part != last:
             contents.append(f'<li class="part">{part}</li>')
         contents.append(f'<li><a href="#c-{stem}">{title}</a></li>')
         label = f'<p class="part">{part}</p>' if part and part != last else ""
-        prose = pandoc(without_title(text, meta["title"]), "-t", "html5", f"--id-prefix={stem}-")
+        prose = pandoc(without_title(text, label_text), "-t", "html5", f"--id-prefix={stem}-")
         pages.append(f'<section class="chapter" id="c-{stem}">{label}<h1>{title}</h1><p class="byline">by {html.escape(info["author"])}</p>{prose}</section>')
         last = part
     page = (f'<!doctype html><html lang="{info.get("language", "en")}"><head><meta charset="utf-8">'

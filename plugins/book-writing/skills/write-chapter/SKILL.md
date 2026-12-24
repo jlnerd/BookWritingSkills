@@ -65,7 +65,7 @@ Then revise it, big things first, using [prose and revision](../../references/cr
 5. **Connection pass:** for every remark, memory and aside, name what prompts it and what picks it up, by [the connected-lines rule](../../references/book-repo.md). Connect or cut the ones that have neither. Invented details are the usual offenders.
 6. Sentences last.
 
-Save it in `chapters/`, with title, number and status in the frontmatter, and update `reference.md`.
+Save it in `chapters/`, starting with the heading `# Chapter N: Title` ([chapter headings](../../references/book-repo.md)), with title, number and status in the frontmatter, and update `reference.md`.
 
 ## 5. Review
 

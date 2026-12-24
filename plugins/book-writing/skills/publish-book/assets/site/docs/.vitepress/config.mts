@@ -16,6 +16,12 @@ const split = (file: string) => {
   return { meta: found ? parse(found[1]) : {}, body: (found ? text.slice(found[0].length) : text).trim() }
 }
 
+// `Chapter 2: Title`, numbered by file name, everywhere a chapter is named.
+const heading = (file: string, title: string) => {
+  const number = /^(\d+)-/.exec(file)?.[1]
+  return number ? `Chapter ${Number(number)}: ${title}` : title
+}
+
 const chapters = (): Chapter[] =>
   readdirSync(join(docs, 'chapters')).filter(f => f.endsWith('.md')).sort()
     .map(f => ({ file: f.slice(0, -3), ...split(join(docs, 'chapters', f)).meta }))
@@ -26,7 +32,7 @@ function sidebar() {
   for (const c of chapters()) {
     const part = c.part ?? 'Chapters'
     if (groups.at(-1)?.text !== part) groups.push({ text: part, items: [] })
-    groups.at(-1)!.items.push({ text: c.title ?? c.file, link: `/chapters/${c.file}` })
+    groups.at(-1)!.items.push({ text: heading(c.file, c.title ?? c.file), link: `/chapters/${c.file}` })
   }
   return groups
 }
@@ -56,6 +62,7 @@ export default defineConfig({
   },
   transformPageData(page) {
     const name = /^chapters\/(.+)\.md$/.exec(page.relativePath)?.[1]
+    if (name) page.title = heading(name, page.frontmatter.title ?? name)
     if (name) page.frontmatter.byline = book.author
     if (name) page.frontmatter.recording = recording(name)
     if (page.relativePath === 'index.md') {
@@ -66,7 +73,7 @@ export default defineConfig({
   themeConfig: {
     draft,
     author: book.author,
-    chapters: chapters().map(c => ({ text: c.title ?? c.file, part: c.part, link: `/chapters/${c.file}` })),
+    chapters: chapters().map(c => ({ text: heading(c.file, c.title ?? c.file), part: c.part, link: `/chapters/${c.file}` })),
     sidebar: sidebar(),
     outline: false,
     search: { provider: 'local' },

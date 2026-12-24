@@ -3,7 +3,7 @@ title: The World That Shouldn't Be There
 target_words: 850
 ---
 
-# The World That Shouldn't Be There
+# Chapter 2: The World That Shouldn't Be There
 
 "I looked up your little world," said Ruth. "It can't have formed there. When that star swelled up, the little world would have been inside it."
 
