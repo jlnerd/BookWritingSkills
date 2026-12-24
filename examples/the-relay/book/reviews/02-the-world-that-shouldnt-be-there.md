@@ -39,3 +39,17 @@ First chapter reviewed with the new order: structure and reader, then voice and 
 Eight findings from the Opus editor, applied, except cutting Tove's "That's the last time", kept so the stakes are unmistakable. Then five sentences recast, because narration still opened on a person far more than the approved samples.
 
 Not verified: no orbit was integrated; the sizes are order-of-magnitude estimates. An AI review finding nothing more does not mean the chapter is good.
+
+## Connected lines, after publishing
+
+The author found the lemon-tree memory disconnected. Both first reviewers had flagged it; it was kept and left out of the tables above. A cold read with the new connection check followed.
+
+| Unconnected line | Action |
+| --- | --- |
+| "Nobody asked her..." and the lemon tree | Connected: Ruth asks, Dele answers |
+| "The port still needed checking." | Cut |
+| The second pulse | Named as a second pulse |
+| "It'll be waiting for the next one" | "your next one" |
+| "So it isn't a mind" | Given a prompt |
+| The power budget | Given a prompt and a response |
+| The opening line | Given a prompt |

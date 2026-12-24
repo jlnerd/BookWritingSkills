@@ -71,6 +71,14 @@ Then say in a line or two what it holds, and ask the question with `AskUserQuest
 
 The author's name, from `book.yml`, is always on the cover, the title page and **at the top of every chapter**, on the site and in the EPUB and PDF.
 
+## Connected lines
+
+**Something before a remark prompts it, and something after picks it up.** A memory, an observation or an aside that nothing leads into and nobody answers reads as dropped in, however good it is alone. Silence or a change of subject counts as picking it up only when the reader can see it is about that remark.
+
+A line planted for a later chapter may wait for its meaning only if `reference.md` lists it under Promises. It still needs its prompt where it sits.
+
+Connect or cut an unconnected line without asking the author, and record what was done in the review file. This applies to lines on a protect list too.
+
 ## Craft references
 
 [`craft/`](craft/) holds research on how good books and chapters are made: [planning](craft/planning.md), [chapters](craft/chapters.md), [fiction](craft/fiction.md), [nonfiction](craft/nonfiction.md), [prose and revision](craft/prose-and-revision.md), [AI habits](craft/ai-habits.md) and [unverified lore](craft/unverified-lore.md). Each skill names the files a step needs; read those, at that step.
