@@ -1,9 +1,9 @@
 {
-  "title": "The Echo",
+  "title": "Chapter 1: The Echo",
   "source": "docs/the-relay/01-the-echo.md",
   "script": "01-the-echo.md",
-  "seconds": 276.5,
-  "text_sha256": "8c78cdf368dc4ccbede68161f7e6fe78181895a22a869fa1d6fb94875550c656",
-  "script_sha256": "0955967109ac5eb4f2098d8091b79c0c94057064f299ce26256adc36c413ebb4",
+  "seconds": 276.9,
+  "text_sha256": "244fe3d619d6d7df2c4bfd099602afe455747beac4577dbb87973c3c4c3f9b6b",
+  "script_sha256": "2f3718031a7ba72c10cdd9a75cd845f1eaa0ad7cc45ea318b8e748537f409141",
   "cast_sha256": "06758d4fb717d5da1f5ccd9ddd9fa4e4f82b9c2f6e222590698ba040471d2ae2"
 }
