@@ -22,7 +22,7 @@ Publishes only what is merged on the main branch. Read [the book repo rules](../
 1. Build, and stop on any error or dead link.
 2. Replace the site's pages on `gh-pages`, but **keep its `audio/` folder**, where recordings live. If the text of a recorded chapter changed, mark its player "recorded from an earlier version".
 3. Push normally, never with force.
-4. Open the live page and check that the new text is there. A successful push isn't proof.
+4. Open the live page and check that the new text is there, and that a player at the top of the chapter loads its recording. A successful push isn't proof. A chapter with no player is not fully published: record it with `audiobook` and publish again.
 
 ## final
 

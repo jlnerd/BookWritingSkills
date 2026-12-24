@@ -50,6 +50,10 @@ The choice is the author's. Never pick for them.
 - **Approved passages:** the winning samples in full. These matter more than the rules.
 - **Changes:** dated notes of what was learned later.
 
+## Narrators
+
+Once the voice is settled, choose the audiobook cast with `audiobook`'s cast step, so chapter 1 is recorded in voices the author picked. If they would rather decide later, a provisional cast is used.
+
 ## Refining later
 
 When an edit or complaint shows the guide is wrong, change the guide, note why, and list published chapters that no longer match. Don't rewrite them unasked.

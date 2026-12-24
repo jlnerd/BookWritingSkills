@@ -1,11 +1,10 @@
 ---
 title: The Echo
 target_words: 800
+draft: true
 ---
 
 # The Echo
-
-> **Draft.** Written by Claude from the author's choices, and not yet signed off.
 
 Dele ran it a third time because Tove was asleep and there was nobody to tell him to stop.
 

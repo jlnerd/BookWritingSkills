@@ -1,1 +1,9 @@
 .dark { --vp-c-bg: #000; --vp-c-bg-alt: #0a0a0a; --vp-c-bg-elv: #111; --vp-c-bg-soft: #111; }
+.draft, .player { margin: 0 0 20px; font-size: 14px; color: var(--vp-c-text-2); }
+.player { padding: 14px 16px; border-radius: 8px; background: var(--vp-c-bg-soft); }
+.player figcaption { margin-bottom: 8px; font-weight: 600; color: var(--vp-c-text-1); }
+.player audio { display: block; width: 100%; }
+.player .row { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; margin-top: 8px; }
+.player select { min-height: 32px; padding: 0 8px; border: 1px solid var(--vp-c-divider); border-radius: 6px; font-size: 16px; background: var(--vp-c-bg); }
+.player a { color: var(--vp-c-brand-1); text-decoration: underline; }
+
