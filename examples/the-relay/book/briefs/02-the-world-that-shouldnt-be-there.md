@@ -47,3 +47,7 @@ The author found that the crew talk as if they already know a mind is steering. 
 4. Test: the shove is due now. Nothing by the rock; the light is by the ship.
 5. Dele asks, badly. Ruth refuses it. Tove cares only where the light is.
 6. Dele caps the laser.
+
+## Rewrite, 2026-12-24
+
+The author found the dialogue abrupt and the chapters too short, and agreed: "full and connected" talk, about 3,000 words, and the added scenes on the rewrite plan. Plot and ending unchanged.

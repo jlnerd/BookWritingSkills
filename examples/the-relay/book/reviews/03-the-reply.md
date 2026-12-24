@@ -11,3 +11,7 @@
 | Argument hard to follow | Speakers tagged; no unseen ping test |
 
 Reviewers: outsider, line editor on Opus, fresh outsider. The last three fixes were not reviewed again. Orbit and power figures are invented.
+
+## Full-length rewrite
+
+Reviewed by an outsider and continuity reader, a dialogue reader, and a second continuity check, all on Opus. Fixed: shards older than the pings they recorded, light arriving too fast, the deadly cost told after the shot, the wrong instrument for the cold fault, clipped or too-neat lines. The last fixes and opener recasting were not reviewed again.

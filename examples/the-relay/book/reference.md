@@ -54,6 +54,18 @@
 - They never told it their names.
 - Other dead stars flash. Their light left before the survey did, so they are not replies to it.
 
+## Added by the full-length rewrite
+
+These replace the older facts above where they differ.
+
+- Dele pinged the patch about sixty-one times and logged five. He admits it in chapter 2.
+- The first shard was swept up on Monday and matches his wavelength all the way through, which Ruth cannot explain. A fourth, from the same sweep, matches only in its outer forty layers.
+- The survey has been aboard seven weeks. The rock is about half a light-hour away.
+- Tove tells the crew before the shot that waiting three weeks costs the way home. They choose to start waiting.
+- A cold laser housing blurs the tracking; Dele fixes it on day nine or ten.
+- The ship's panels give almost nothing until the disc lights them.
+- What each wants at home: Dele to show somebody, Ruth a bench that doesn't shake, Tove rain.
+
 ## Promises
 
 - The rock on an aimed path (chapter 1), explained in 2, resolved in 3.

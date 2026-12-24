@@ -69,3 +69,7 @@ The author found the lemon-tree memory disconnected. Both first reviewers had fl
 | Rock's ejection doubtful | Softened to missing the giant planet; not calculated |
 
 Reviewers: an outsider, a line editor on Opus, then a fresh outsider. The last clarity edits were not reviewed again.
+
+## Full-length rewrite
+
+Reviewed by an outsider and continuity reader, a dialogue reader, and a second continuity check, all on Opus. Fixed: shards older than the pings they recorded, light arriving too fast, the deadly cost told after the shot, the wrong instrument for the cold fault, clipped or too-neat lines. The last fixes and opener recasting were not reviewed again.

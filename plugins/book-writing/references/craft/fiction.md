@@ -15,6 +15,8 @@ These are defaults, not rules. The book's voice guide and the author's choices c
 
 ## Dialogue
 
+Read [dialogue](dialogue.md) before drafting or reviewing talk. "No filler" below means noise: keep the words that show one person heard another.
+
 - Each exchange moves events, changes pace or reveals someone. [Kirkus](https://kirkusreviews.com/writers-center/writing/five-things-avoid-when-writing-dialogue)
 - People who say exactly what they mean need rewriting. [Kill Zone](https://killzoneblog.com/?p=42834) *(part)*
 - Plain tags, few names in address, no greetings or filler, information spread over several talks. [Kirkus](https://kirkusreviews.com/writers-center/writing/five-things-avoid-when-writing-dialogue)
