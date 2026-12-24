@@ -24,3 +24,7 @@ Opus line editor, all applied: the decisive control test now states its result; 
 Three reviewers on the redraft. Fixed: a stray "A seventh"; ordinary dust echoes should be broadened by motion; layer spacing is half the wavelength in the material; the tail is now clearly in time; a redundant instrument test cut; Ruth's move to the floor.
 
 Rejected: removing every thought and want (the author asked for them). Carried to chapter 2: why only one patch behaves this way.
+
+## Full-length rewrite
+
+Reviewed by an outsider and continuity reader, a dialogue reader, and a second continuity check, all on Opus. Fixed: shards older than the pings they recorded, light arriving too fast, the deadly cost told after the shot, the wrong instrument for the cold fault, clipped or too-neat lines. The last fixes and opener recasting were not reviewed again.

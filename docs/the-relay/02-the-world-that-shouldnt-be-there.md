@@ -1,110 +1,228 @@
 ---
 title: The World That Shouldn't Be There
-target_words: 1100
+target_words: 3000
 ---
 
 # Chapter 2: The World That Shouldn't Be There
 
-"It's still getting brighter," said Dele.
+"It's still getting brighter," said Dele, who had not moved from the window.
 
-"Then it'll be there in ten minutes," said Tove. "Look at this first." On her screen she had the little world, the one the rock was going to miss.
+"Then it'll still be there in ten minutes," said Tove. "I'm not ignoring it. I can't do anything about a light, and I might be able to do something about a rock. Come and look at this first."
 
-"It can't have formed there," said Ruth, who had been looking it up. "When that star swelled, anywhere that close was inside it."
+On her screen she had the little world, the one the rock was going to miss. Ruth was already beside her with the arrival log open. She had been reading it for some minutes, running her finger along the lines, and now she turned it round so that Tove could see.
 
-"So it moved in."
+"I wanted to know what was on it, if it's about to have something that size go past. Ice all over, smooth, hardly a crater. Fine. But look where it is. When that star swelled up, before it shrank to what it is now, it would have been bigger than that orbit. Anything going round that close was inside it. So it can't have formed there. It can't even have been there."
 
-"Thrown? By that big planet farther out?" said Dele.
+"So it moved in afterwards."
 
-"Thrown things go round long and thin. That's round as a plate." Tove drew its orbit, a blue circle. "Watch the circle. Not the rock. Every time the rock goes by, the world drops in a hair, and the rock hands the difference to the giant planet farther out. Run it backward and the world gets the hair back."
+"Thrown in, though?" said Dele. He had come over after all. "By that big planet farther out? They do that, don't they, fling things about?"
 
-"That's nothing," said Dele.
+"They do, and when they do, the thing goes round long and thin. In close, out far, in close. This one's as round as a plate." She drew the orbit, a blue circle. "Now watch the circle. Don't watch the rock. I know you want to watch the rock. Every time the rock passes behind the world, like this, the world drops in toward the star by a hair, and the rock carries the difference out and hands it to the big planet. That's just what happens when two things pass. So if I run it backward, the world gets its hair back."
 
-Then she set it running backward, pass after pass. On the third the rock sailed wide and never came near again. Tove typed one number and started over. This time the passes kept coming, and the three of them watched the rock go round. It was some time before anyone noticed that the circle was getting bigger. It crept out past the inner shards, past the ship, out to where the star was a white point and water would be as hard as granite. The date in the corner, counting back, had run out of room. Out there was where the world had started.
+"How big a hair?"
 
-"I can't picture anything that slow," said Ruth.
+"On this pass? I'd have to show you with the line turned up." She pointed with her spoon. The blue circle had widened by less than the width of the line that drew it.
 
-Tove didn't look away from the screen. "My grandfather had a lemon tree in a pot, and he walked it round the yard after the sun. A bit at a time. You never saw it move."
+"That's nothing," said Dele, with real relief.
 
-"Nobody's carrying that round a yard," said Dele.
+"Once, it's nothing."
+
+She set the thing running backward, pass after pass. On the third the rock sailed wide and never came near the little world again, and the circle stayed as it was. Tove looked at that for a while. She typed something, a single short entry, and started over. This time the passes kept coming.
+
+The three of them watched the rock go round. It was some time before anyone noticed that the circle was getting bigger. It crept out past the inner shards, past the ship, out to where the star was a white point and water would be as hard as granite. The date in the corner, counting back, had run out of room and started showing powers of ten. Out there was where the world had begun.
+
+"That's what it comes to," said Tove, when it stopped. "That rock's been walking the world in from out there, a hair at a time, for longer than I can say."
+
+Dele found that he had hold of the back of Tove's seat.
+
+"I can't picture anything that slow," said Ruth quietly. "I can say the number. I can't make it mean anything. A hair a century, and you'd have to go on and on and on."
+
+Tove did not look away from the screen.
+
+"My grandfather had a lemon tree in a pot, and he walked it round the yard after the sun. It was heavy, and he had a bad back, so he never carried it. He'd get the heel of his shoe against it and shift it a few inches, and go in, and come out later and shift it again. I was small. I used to sit and try to catch the tree moving, and I never did, and by evening it was on the other side of the yard."
+
+"Yes, but he was there," said Dele. "That's the difference, isn't it? Nobody's carrying that round a yard."
 
 "No," she said, and went on watching it.
 
-"What did you type?"
+"What did you type?" said Ruth. "Just now, before you started it again. It only did two passes the first time."
 
-"A shove. On the rock, fourteen months before each pass, a few centimeters a second. Same every time."
+Tove took a moment over that. The cup she picked up was cold, and she held it anyway.
 
-"So you told it the answer. Off a few weeks' tracking."
+"A shove. I gave the rock a shove, fourteen months before each pass. A few centimeters a second. It's the same one every time, and it's tiny, and without it you don't get any of that."
 
-"I told it one number. The tracking can't date the passes. It can tell me that without the number there are only two, and then the rock never comes back."
+"So you told it the answer," said Dele. "Didn't you? You wanted the world to go out to the cold, and you put in what it took. And you've got, what, seven weeks of tracking? You can't know where that rock was a million years ago."
 
-"Outgassing."
+"No, I can't. I couldn't tell you which pass was when, or how many there were, and if Ruth asks me for a date I'll laugh. But look. With nothing on it, you get two passes and then it's gone for good. With one number on it, one, not a different one each time, it can go on as long as you like, and the world walks all the way out to where a world could form. I didn't have to fiddle it. I'd be happier if I had."
 
-"With what?"
+"So something pushes it," said Ruth. "Regularly. All right, what? It could be outgassing. Comets do it. The side toward the star warms up, the ice boils off, and it's a little rocket."
 
-He went over the rock in his mind for a vent or a patch of ice. It had nothing on it to boil.
+"With what?" said Dele. He had already been over the rock in his mind, looking for a vent or a patch of frost, because he would have liked a patch of frost very much. "Look at its temperature. That star's barely warming our hull. There's nothing on it that could boil, and if there had been, it'd have boiled off in the first thousand passes."
 
-"Something we haven't seen, pulling on it?" said Ruth.
+"Something we haven't seen, then, pulling on it. A dark lump going round with it."
 
-"It'd pull on us. I'd have been correcting for it since we got here."
+"It'd be pulling on us too. I've been correcting our drift every night since we got here, and every bit of it's accounted for."
 
-"Sunlight," said Dele.
+"Sunlight," said Dele. "Light pushes. It's not much, but if you leave it long enough..."
 
-"From that? On something that size?"
+"From that? On something a thousand kilometers across? You'd get more out of breathing on it."
 
-Ruth nodded at the window. "From that, then."
+Ruth had been looking past both of them at the window.
 
-Tove looked at the bright place a long moment. "Right up beside the rock, for a few weeks? It could."
+"From that, then," she said.
 
-At the bench Ruth had two more shards, swept up on other days, and was laying their traces under the first. There were three combs now, no two with teeth at the same spacing. Only the first matched his laser.
+"It hasn't got anything to push with," said Dele. "Only what the star gives it."
 
-"So mine's a fluke," said Dele, hopeful.
+"It holds it. You watched it hold yours. If it can save up and let go all in one place, it doesn't need much coming in."
 
-"Or each one matches whatever light there is where it grew. That's three. I wouldn't hang a coat on three."
+The disc lay where it always lay, except that along the near side it was brighter than he had ever known it, bright enough now that it put a faint edge on the frame of the window. Tove looked at it for a long moment, and for once did not have an answer ready.
 
-In the log he wrote *fluke* anyway, and felt better.
+"If it was right up beside the rock," she said slowly, "and stayed there a few weeks? Yes. It could. I don't like it, but the sum comes out."
+
+* * *
+
+Ruth would not talk about it. She had three more shards in the case, two from other days and one from the same sweep as the first. She said that if people were going to start saying things about light then she was going to section them first, and took herself aft.
+
+Tove slept for an hour in the seat with her arms folded. Dele was supposed to sleep too. He lay in his bunk with the log on his chest and looked at the five entries.
+
+He could remember the sixth and the seventh quite clearly. After that they ran together. There had been short ones, long ones, pairs, and the one with the notch in it, which he had been particularly pleased with. He made a mark for each that he could swear to, and then more marks for the ones he was nearly sure of. When he had finished there were sixty-one. It might have been seventy.
+
+Each of them had lasted a few millionths of a second. All together they would not have warmed a cup of water. He worked that out on the margin of the page. It was true. He worked it out again. But nothing about it had been a question of warmth. It did not make him feel any better, and he could not have said why.
+
+He could tell them. He rehearsed it, lying there. I pinged it more than I said. It sounded so small that they would ask why he had not said so, and he did not have an answer that he liked.
+
+He did not tell them.
+
+* * *
+
+"I need somebody to check I'm not being stupid," said Ruth at midday. She had four traces laid under one another on the bench, and she had not eaten. "The first is Monday's. These two are other days, and this last one's Monday again. Same sweep, same hour. Same bit of the disc, as near as I can get it."
+
+"So it should match the first."
+
+"It should, all of it. I'd more or less decided what was going on, you see. Each patch of the disc has whatever light it has, and the stuff growing there takes its spacing from that, the way frost takes the shape of the window. Nobody listening to anybody. Just growth. And the three of them have three different spacings, which was very comforting, because yours was then just the one that happened to fit." She touched the fourth trace. "Count me the first hundred on this."
+
+He counted. It did not fit his color. It did not fit anything.
+
+"But that's what you wanted, isn't it? If it doesn't match my laser, then it's got nothing to do with me."
+
+"It would be, if it had come from somewhere else. But it was right beside the first one. If they just copy whatever light's around them, those two ought to be the same, and they're not even close. So that's my nice explanation gone." She put the loupe to her eye again. "Unless I've mislabeled them, and I don't mislabel. Hold on. Wait. Where are you starting your count?"
+
+"At the middle. Where it's cleanest."
+
+"Start at the outside."
+
+He started at the outside. For the first forty layers the teeth stood exactly half his wavelength apart. Then they changed, and ran on at the other spacing all the way in.
+
+Ruth took the loupe from him without asking and looked for a long time.
+
+"And I don't know why Monday's first one matches you all the way through and this one only does at the edge," said Ruth. "I'd like that noted. I've no story for it at all."
+
+She turned the grain over once more.
+
+"The outside is the newest," she said. "That's how a layered thing grows. It adds to the outside. So it was making one thing for I don't know how long, years, and then it stopped, and started making another."
+
+"When? How long does forty layers take?"
+
+"I've no idea. In my tank, at home, forty layers would be a fortnight. Out here it should be forever. There's nothing to grow from."
+
+"We've been pinging for seven weeks."
+
+"Don't," said Ruth. "Don't do that. It's one grain. I'm not writing down that a crystal changed its mind because you shone a torch at it."
+
+"I didn't say it changed its mind."
+
+"You were about to. I could see you getting ready."
+
+On the fourth case label went the word *anomalous*, which he had not known her to write before, underlined. The underlining held her for some time.
 
 ·
 
 *A new one, near. A single color. All that can turn, turns, and waits.*
 
-·
+* * *
 
-The number was still up when Ruth came over from the bench. "When's the next shove?"
+"When's the next shove?" said Ruth. She had come forward with her sleeves still rolled. It was the first thing she had said to either of them in some hours.
 
-"Fourteen months before the pass." Tove counted it off on the screen, though they could all do it. "If it's real? Now."
+"Fourteen months before the pass," said Tove. She counted it off on the screen, although they could all do it. "If there's any such thing as a shove, it starts about now."
 
-"Then look. If it's light, you'll see it."
+"Then look. You said it'd have to be light, close up, for weeks. If it's there you'll see it, and if you don't see it we can all have some food and stop talking like this."
 
-For an answer Tove gave the rock everything the ship had, and Dele ran the gain up for her until the noise crawled. There was no lit patch beside it, no jet, no puff of dust. Out along its bearing the disc was as dim as he had ever seen it. All the brightness was on the near side, facing the ship, slowly thickening round the spot where he had pointed first. His first pulses were still coming back from there, faint and clean.
+"And if it's late?"
 
-"Those should have stopped," said Ruth. "You've lit it up and it's glowing?"
+"Then we'll have looked and seen nothing, and I'll feel a little better. You're the one with the numbers, Tove. Look."
 
-"Off a few pings? Hours later, and climbing?"
+"We're seeing it half an hour late as it is," said Tove. "If it's only just come on, we could miss it."
 
-With her number taken out, Tove ran the rock forward, once. On the screen the two marks passed close. The world's circle hardly stirred, and for a second Dele thought that was good news. Then the rock came out on a new line that missed the big planet altogether.
+"Then we'll look again, and again after that. Please. I can't work with this going round in my head."
 
-"Without the big one it never gets back to the little world," she said. "Millions of years of this, if I've got it right, and it stops the week we turn up."
+For an answer Tove gave the rock everything the ship had. Round swung the big dish. She opened the survey camera and told Dele to run the detector gain up until the noise crawled. That left his nose almost on the panel. The rock came up as a gray smudge, lit on one side by the star. There was nothing beside it. There was no lit patch, no jet, no puff of dust. Twenty minutes became an hour. A thing might start small, Tove said. Two more hours went by in turns, and in the third it was Ruth, who had wanted so badly for there to be nothing, who kept saying wait, what's that, and it was never anything.
 
-It would have been easy to leave it there. It was after six, and he was very tired. "What if that's the shove?" He didn't point. "All that. Only it's over here, because something over here got its attention."
+Out along the rock's bearing the disc was as dim as he had ever seen it. All the brightness was on the near side, facing the ship, slowly thickening round the spot where he had pointed first. His own pulses were still coming back from there, faint and clean.
+
+"Those should have stopped," said Ruth. She had seen where he was looking. "Surely? You've lit it up and it's glowing, is that it? Like the hands of a watch?"
+
+"Off a few pings? Hours later? And it's going up, Ruth. A glow goes down."
+
+"How many is a few?" said Tove, without turning round.
+
+The coolant ticked.
+
+"Sixty," he said. "About. Sixty-one that I'm sure of."
+
+She did turn round then. She looked at him, and at the log, and he waited for her to say something about the water loop or the cold housing.
+
+"All right," said Tove. "I wish you'd told me at five."
+
+With the shove taken out again, she ran the rock forward, once. On the screen the two marks passed close. The world's circle hardly stirred, and for a second Dele thought that was good news. Then the rock came out on a new line, long and nearly straight, that missed the big planet altogether.
+
+"Without the big planet to swing it, it never gets back to the little world," said Tove. "That's the end. If I've got any of this right, it's been going on since before there were people, and it stops the morning after we start shining a light about."
+
+"If you've got it right," said Ruth. "Which is a very large if, and I want that said. A number you typed in, and a grain I can't explain."
+
+"And a light that's in the wrong place."
+
+It was getting on for evening. None of them had eaten since noon, and Dele, who was very tired, might easily have left it there.
+
+"What if that's the shove?" he said. He did not point. "All that. What if it's the same thing, the light it was going to use, only it's over here, because something over here got its attention."
 
 "Its," said Ruth.
 
-"The disc. I don't know. I shone a light at it."
+"The disc. I don't know what to call it. Look, I shone a light at it, over and over, and it's turned round."
 
-"I grow those things, Dele. You can't get a crystal to look round."
+"No. I'm sorry, but no. I grow those things. I've spent fifteen years with them. They're very beautiful and they'll do astonishing things if you're careful, and they don't want anything. You can't get a crystal to look round."
 
-"No," he said. "Probably not."
+"Not one crystal."
 
-"I don't care if it's fairies," said Tove. "That light is here. It needs to be out by the rock." In front of her the power budget was open. Under her nail was one line, the single shot they could spend and still get home.
+"Not any number of crystals. Where would it keep it? The wanting?"
+
+"Where do you keep yours?"
+
+"Oh, that's cheap," said Ruth, and she was really angry, and her voice shook. "That's the sort of thing people say at parties. You've frightened yourself, because you didn't write them down, and now you'd rather have done something enormous than something careless."
+
+He had no answer. It might even be true. He looked at his hands.
+
+"That was hard," said Tove.
+
+"It was. I'm sorry. I'm not sorry about the crystal."
+
+"I don't much mind what it is, tonight." Tove drew the power budget toward her. "What bothers me is that it's here and it isn't out there, and we may be why. If we've broken something that's been running that long, I want to know whether we could put it back."
+
+"Put it back how? With what?"
+
+Under her nail was one line, the single shot they could spend and still get home.
 
 "You said that stays there," said Dele.
 
-"I did." Her finger didn't move.
+"I did." Her finger did not move. "I've not said anything different. I'm looking at it."
 
-In his head a second pulse was half worked out already, three gaps, each longer than the last. A mirror could blur them. But if a fourth came back, longer again, something had been counting. He found he had no wish at all to try.
+* * *
 
-The laser was still on standby at the port, the housing warm, ready in under a second. Dele had made the cap himself, out of the lid of a sample jar, and had never been sure of the thread.
+In his head a second test was half worked out already. Three gaps, each longer than the last. A mirror could blur them, and dust could smear them, but if a fourth came back, longer again, then something had been counting. It was a good test. It would take four minutes and cost nothing. He found that he had no wish at all to try it.
 
-"What's that for?" said Ruth.
+The laser was still on standby at the port, the housing warm, ready in under a second. He got out the cap that went over the port and began to screw it on. It was his own work, out of the lid of a sample jar, and had never been sure of the thread. It had not been on since the shakedown flight.
 
-"Dust," he said, and turned it until it stopped.
+"What's that for?" said Ruth. She was in the hatch, with a cup in each hand.
+
+"Dust," he said.
+
+She watched him a moment longer. Then she put one of the cups down where he could reach it and went to bed. He turned the cap until it stopped.

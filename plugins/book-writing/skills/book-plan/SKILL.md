@@ -46,6 +46,7 @@ Read [planning](../../references/craft/planning.md), [chapters](../../references
 - the arcs it moves, and how far;
 - anything it must set up or pay off;
 - how it opens and how it ends, as types from [chapters](../../references/craft/chapters.md);
+- its target length in words, checked against the lengths there, with a total for the whole work;
 - a rough length.
 
 Don't plan scenes, sections or examples yet. Give the next two or three chapters a little more detail than the rest, and mark guesses as guesses.

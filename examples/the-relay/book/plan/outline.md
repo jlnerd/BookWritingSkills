@@ -1,6 +1,6 @@
 # Outline
 
-Approved by the author on 2026-12-24. Three chapters, about 800 words each. Revised to four chapters by the author on 2026-12-24.
+Approved by the author on 2026-12-24. Three chapters, about 3,000 words each. Revised to four chapters, and to this length, by the author on 2026-12-24.
 
 ## Main arcs
 

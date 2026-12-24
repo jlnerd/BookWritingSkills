@@ -27,3 +27,7 @@ The author's notes: too much "he did this, he did that"; let in brief thoughts a
 | Dele alone | A fault he can fix by breakfast | That his own instrument is failing him | That it must be the ship |
 | Ruth | To keep the shard unspoiled long enough to be sure | That she is seeing order because she wants to | That the shard alone could do it |
 | Tove | Everyone home | That they will talk themselves into spending the spare shot | That the track is only a hazard |
+
+## Rewrite, 2026-12-24
+
+The author found the dialogue abrupt and the chapters too short, and agreed: "full and connected" talk, about 3,000 words, and the added scenes on the rewrite plan. Plot and ending unchanged.

@@ -14,12 +14,13 @@ Before spending on reviewers, look for leftover placeholders, broken links or im
 
 ## 2. Structure and reader
 
-Big problems first: there is no point polishing a passage that will be cut. Run three reviewers in parallel. Tell them to ignore sentence-level faults, which are handled later.
+Big problems first: there is no point polishing a passage that will be cut. Run these reviewers in parallel. Tell them to ignore sentence-level faults, which are handled later.
 
 | Reviewer | Reads | Looks for |
 | --- | --- | --- |
 | **Structure** | the chapter; [chapters](../../references/craft/chapters.md), [AI habits](../../references/craft/ai-habits.md), and [fiction](../../references/craft/fiction.md) or [nonfiction](../../references/craft/nonfiction.md); **then** the brief | First, from the text alone: a reverse outline, what is different by the end, and what could be removed. Then where the draft departs from the agreed plan. Weak opening or ending, a middle that doesn't follow, and habits of the story that hurt a passage. |
 | **Reader** | the promise's description of the reader, and the chapters up to this one | Where they were bored, confused or unconvinced, each tied to a quoted line. For nonfiction, every term or step not explained. What they expect next, and whether they would turn the page. Also **every unconnected line**: a remark nothing before it prompts or nothing after it picks up. And up to three passages that gripped them. |
+| **Dialogue** (any chapter with talk) | the chapter and [dialogue](../../references/craft/dialogue.md) | The reviewer duties in that file, with quoted evidence. |
 | **Outsider** (fiction and memoir) | **only** the published chapters up to this one. Never the brief, outline, `reference.md`, back cover or review files | Every conclusion, guess or turn of phrase that a character had no grounds for by then, or reached without trying the obvious explanation first. Text set apart as something the characters can't see is not their knowledge. |
 
 Ground or cut every outsider finding, without asking the author, by [what a character knows](../../references/book-repo.md), then run a fresh outsider on the revised text.

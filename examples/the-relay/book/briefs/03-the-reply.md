@@ -11,3 +11,7 @@
 ## Plan (agreed)
 
 1. The gap test. 2. The argument. 3. The shot, then three weeks of watching that costs the way home. 4. The disc recharges the ship through its collectors. 5. A far star flashes, then more.
+
+## Rewrite, 2026-12-24
+
+The author found the dialogue abrupt and the chapters too short, and agreed: "full and connected" talk, about 3,000 words, and the added scenes on the rewrite plan. Plot and ending unchanged.

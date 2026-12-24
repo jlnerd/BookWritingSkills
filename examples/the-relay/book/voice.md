@@ -10,7 +10,7 @@ Quiet, close and exact. Big things seen by small, tired, decent people, with the
 - **Explain by having people watch something together.** Someone runs the model. Someone else says it's nothing.
 - **Use exact, homely comparisons.** "He knew its faults the way you know a family car."
 - **Keep the biggest moments the smallest on the page.** "They ran out of hands."
-- **Let people talk past each other a little,** in short lines, with plain "said". They may dodge or change the subject, but the reader sees what set them off.
+- **Let people talk like people,** with plain "said". Whole thoughts, reasons and reactions; each reply takes up the last. A short line is for weight, now and then. The narration stays spare.
 - **Trust the reader** with one real technical detail per scene, correct and unexplained.
 
 ## Avoid
@@ -79,6 +79,8 @@ Quiet, close and exact. Big things seen by small, tired, decent people, with the
 The author likes quiet and human, vast and calm, and dense and strange science fiction. General impressions, not researched: human-scale scenes carrying a large idea; scale stated plainly; trust in the reader.
 
 ## Changes
+
+- 2026-12-24: the author found the dialogue abrupt and broken and chose "full and connected" talk. Narration unchanged; the samples below predate this.
 
 - 2026-12-24: the author found a memory in chapter 2 disconnected. Every remark now needs a prompt and a reply.
 

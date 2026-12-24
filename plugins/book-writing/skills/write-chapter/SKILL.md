@@ -35,7 +35,9 @@ Research what the chapter needs. Open and read each source, then add its claims 
 
 ## 3. Plan the chapter
 
-Read [chapters](../../references/craft/chapters.md), [AI habits](../../references/craft/ai-habits.md), and [fiction](../../references/craft/fiction.md), [nonfiction](../../references/craft/nonfiction.md) or both, as the chapter needs.
+Read [chapters](../../references/craft/chapters.md), [AI habits](../../references/craft/ai-habits.md), and [fiction](../../references/craft/fiction.md), [nonfiction](../../references/craft/nonfiction.md) or both, as the chapter needs. For any scene with talk, read [dialogue](../../references/craft/dialogue.md).
+
+**Length first.** Check the target against [chapters](../../references/craft/chapters.md) and the whole work's length, and agree it with the author. Plan enough scenes, reactions and passing time to fill it.
 
 Write a short plan: the opening, each section or scene with its purpose, the turn, the ending, and what is different by the end. Check it against the chapter's job and arcs in the outline.
 
@@ -64,7 +66,8 @@ Then revise it, big things first, using [prose and revision](../../references/cr
 4. Delete sentences that state the theme. Check the other habits of the story in [AI habits](../../references/craft/ai-habits.md).
 5. **Connection pass:** for every remark, memory and aside, name what prompts it and what picks it up, by [the connected-lines rule](../../references/book-repo.md). Connect or cut the ones that have neither. Invented details are the usual offenders.
 6. **Knowledge pass:** read each line of speech and thought as the character, with only what they have seen by then, by [what a character knows](../../references/book-repo.md). Rewrite any that assume what the author knows.
-7. Sentences last.
+7. **Dialogue pass:** run the checks in [dialogue](../../references/craft/dialogue.md) on every exchange.
+8. Sentences last.
 
 Save it in `chapters/`, starting with the heading `# Chapter N: Title` ([chapter headings](../../references/book-repo.md)), with title, number and status in the frontmatter, and update `reference.md`.
 
