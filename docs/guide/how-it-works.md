@@ -1,0 +1,12 @@
+# How it works
+
+1. **Plan.** `book-plan` interviews you, tests the idea, and writes a promise, a few main arcs and a short sketch of each chapter. You approve it.
+2. **Find the voice.** `book-voice` writes the same moment several ways. You pick.
+3. **Give the go.** `book-wayfinder` opens the book map, and a map for chapter 1.
+4. **For each chapter:** a short interview and a plan you approve, then drafting, review, and publishing to the reading site.
+5. **Sign off.** You read it. Notes go to `revise-chapter`. The next chapter starts only after you say so.
+6. **Finish.** A whole-book read, then EPUB and print PDF if you want them.
+
+Questions always arrive in a dialog, and anything you need to review arrives as a page you can open.
+
+> **Status:** early. The sample story is the first real use, and parts such as publishing and audio are still being tried.

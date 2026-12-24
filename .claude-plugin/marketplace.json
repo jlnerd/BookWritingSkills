@@ -1,0 +1,13 @@
+{
+  "name": "book-writing",
+  "owner": { "name": "John T. Leonard", "url": "https://github.com/jlnerd" },
+  "metadata": { "description": "Claude Code skills for writing a book, from idea to published chapters and audio." },
+  "allowCrossMarketplaceDependenciesOn": ["aifactory-base"],
+  "plugins": [
+    {
+      "name": "book-writing",
+      "source": "./plugins/book-writing",
+      "description": "Plan, voice, write, review, revise and publish a book with Claude as co-author."
+    }
+  ]
+}

@@ -2,3 +2,6 @@ node_modules/
 __pycache__/
 docs/.vitepress/dist/
 docs/.vitepress/cache/
+docs/public/audio/
+examples/*/book/audio/out/
+examples/*/book/audio/auditions/

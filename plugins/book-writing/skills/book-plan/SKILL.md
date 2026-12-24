@@ -1,0 +1,51 @@
+---
+name: book-plan
+description: Turn a book idea into an approved promise, main arcs and a light chapter outline by interviewing the author, testing the idea and structuring the argument or story. Works for any kind of book. Use when the user has a book idea, wants to outline or restructure a book, or asks whether an idea is a book.
+argument-hint: "[idea, notes or existing outline]"
+---
+
+# Book plan
+
+Produce two short files the author approves: the promise, and an outline that sketches the whole book. **Stay at a high level.** Each chapter's detail is worked out when it is that chapter's turn. Read [the book repo rules](../../references/book-repo.md) first.
+
+## 1. Interview
+
+Follow `plan-through-questioning` from `aifactory-base`: rounds of questions through `AskUserQuestion`, recommended answer first. Read any notes, drafts or talks the author has before asking. Settle, in this order:
+
+1. **What it is**, in the author's own words. Offer a few starting directions as options and invite a typed answer.
+2. **The reader:** who picks it up, what they already know or love, and what has changed for them by the last page.
+3. **Why this author:** the experience, access or obsession that nobody else brings.
+4. **The spine:** the one claim the book argues, or the one question that keeps a reader turning pages.
+5. **The edges:** what the book leaves out.
+6. **Practicalities:** length, publishing route and deadline.
+
+## 2. Test the idea
+
+Before outlining, look for reasons it won't work:
+
+- Search for the closest existing books. List three to five that you confirmed exist, and what this one offers that they don't.
+- Name the strongest reason a reader would put it down.
+- Check there is a book's worth of material. If it is really an essay, say so.
+
+Give the author the result plainly, even when it is unwelcome.
+
+## 3. Structure
+
+Offer two or three different shapes, each with a few lines on how it would feel to read, and let the author choose. Then write the outline.
+
+**Main arcs first.** An arc is anything that has to develop across chapters: a character's change, a relationship, a mystery, a line of argument, the reader's growing skill. Most books have two to five. For each, write where it starts, its two or three turning points, and where it ends.
+
+**Then sketch each chapter in three or four lines:**
+
+- its job in one sentence;
+- the arcs it moves, and how far;
+- anything it must set up or pay off;
+- a rough length.
+
+Don't plan scenes, sections or examples yet. Give the next two or three chapters a little more detail than the rest, and mark guesses as guesses.
+
+**Test:** read only the one-sentence jobs, top to bottom. They should tell the story or make the argument. Cut or merge any chapter that doesn't move it along.
+
+## 4. Approve and save
+
+Show the promise, the arcs and the outline as an HTML page (see [the book repo rules](../../references/book-repo.md)), name the weakest chapter, and ask for approval. **Don't continue without it.** Then save `book.yml`, `plan/promise.md` and `plan/outline.md`, and start `reference.md` with what is already fixed.
