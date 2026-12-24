@@ -2,8 +2,8 @@
   "title": "The Echo",
   "source": "docs/the-relay/01-the-echo.md",
   "script": "01-the-echo.md",
-  "seconds": 245.9,
-  "text_sha256": "dcf8fce6852264fa79ff415017fa95f66575f3dd32f5ef222136f42e8e2b1603",
-  "script_sha256": "0d5b8231d7bf0876748b4081269b0bf61a0b5a4a412034652387a74b7b58e01d",
+  "seconds": 276.5,
+  "text_sha256": "8c78cdf368dc4ccbede68161f7e6fe78181895a22a869fa1d6fb94875550c656",
+  "script_sha256": "0955967109ac5eb4f2098d8091b79c0c94057064f299ce26256adc36c413ebb4",
   "cast_sha256": "06758d4fb717d5da1f5ccd9ddd9fa4e4f82b9c2f6e222590698ba040471d2ae2"
 }
