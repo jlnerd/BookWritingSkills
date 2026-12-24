@@ -1,5 +1,7 @@
 # BookWritingSkills
 
+**📖 Website: https://jlnerd.github.io/BookWritingSkills/**
+
 A [Claude Code](https://code.claude.com) plugin for writing a book with Claude as your co-author. One map holds the whole book, each chapter gets its own map, and nothing moves on until you sign off.
 
 > **Status:** early and in progress. The skills are drafted, and are being tried for the first time on the sample story in [the sample story](docs/the-relay/01-the-echo.md), planned in [`examples/the-relay`](examples/the-relay).
