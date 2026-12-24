@@ -85,6 +85,7 @@ def init(title: str, author: str) -> None:
             {"title": title, "author": author, "description": "", "kind": "", "status": "draft"},
             sort_keys=False, allow_unicode=True),
         BOOK / "reference.md": "# Reference\n\nWhat must stay true across chapters.\n",
+        BOOK / "back-cover.md": f"# {title}\n\n*by {author}*\n",
     }
     for path, text in files.items():
         if not path.exists():
@@ -193,6 +194,8 @@ def recordings(fetch: bool) -> None:
                 shutil.unpack_archive(f"{tmp}/a.tar", tmp)
                 shutil.copytree(f"{tmp}/audio", target, dirs_exist_ok=True)
     kept = {p.stem for p in CHAPTERS.glob("*.md")}
+    if (BOOK / "back-cover.md").is_file():
+        kept.add("back-cover")  # the title page's recording
     for source in (BOOK / "audio/out").glob("*.*"):
         if source.is_file() and source.stem in kept and source.suffix in {".mp3", ".json", ".txt"}:
             target.mkdir(parents=True, exist_ok=True)

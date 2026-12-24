@@ -77,7 +77,7 @@ After each sign-off, compare the finished chapter with the plan:
 3. **Small adjustments** to later sketches: make them, and list them for the author.
 4. **Changes to the promise, a main arc, the ending, or the number or order of chapters:** propose them with a recommendation, and wait for the author's decision.
 5. If a chapter already signed off now needs to change, say which and why. It is reopened only if the author agrees, and then needs a new sign-off.
-6. Check the back cover (`docs/index.md`) against the chapter just signed off and the updated outline. Refine what no longer fits, have the Opus sub-agent review any change, republish, and show the author the old and new text at the next sign-off. A change to what it promises is a change to the promise: ask first.
+6. Check the back cover (`book/back-cover.md`) against the chapter just signed off and the updated outline. Refine what no longer fits, have the Opus sub-agent review any change, re-record the title page, republish, and show the author the old and new text at the next sign-off. A change to what it promises is a change to the promise: ask first.
 7. Close the chapter map, add its line to the book map, and open the next chapter's map.
 
 ## 6. Finish

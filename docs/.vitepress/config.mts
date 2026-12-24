@@ -7,10 +7,12 @@ const docs = join(import.meta.dirname, '..')
 
 // The player for a chapter page. A recording of older text is labelled, never hidden.
 function recording(page: string) {
-  const name = /^the-relay\/(\d+-.+)\.md$/.exec(page)?.[1]
+  const front = page === 'the-relay/index.md'
+  const name = front ? 'back-cover' : /^the-relay\/(\d+-.+)\.md$/.exec(page)?.[1]
+  const source = front ? join(docs, '../examples/the-relay/book/back-cover.md') : join(docs, page)
   const at = join(docs, 'public/audio', name ?? '')
   if (!name || !existsSync(`${at}.mp3`) || !existsSync(`${at}.json`)) return undefined
-  const body = readFileSync(join(docs, page), 'utf8').replace(/\r\n/g, '\n').replace(/^---\n[\s\S]*?\n---\n/, '').trim()
+  const body = readFileSync(source, 'utf8').replace(/\r\n/g, '\n').replace(/^---\n[\s\S]*?\n---\n/, '').trim()
   const made = JSON.parse(readFileSync(`${at}.json`, 'utf8'))
   return { src: `/audio/${name}`, current: made.text_sha256 === createHash('sha256').update(body).digest('hex') }
 }
@@ -24,6 +26,7 @@ export default defineConfig({
   transformPageData(page) {
     if (/^the-relay\/\d+-/.test(page.relativePath)) page.frontmatter.byline = 'John T. Leonard'
     page.frontmatter.recording = recording(page.relativePath)
+    if (page.relativePath === 'the-relay/index.md') page.frontmatter.listen = 'Listen to the back cover'
   },
   themeConfig: {
     nav: [
