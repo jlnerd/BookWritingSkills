@@ -71,6 +71,12 @@ Then say in a line or two what it holds, and ask the question with `AskUserQuest
 
 The author's name, from `book.yml`, is always on the cover, the title page and **at the top of every chapter**, on the site and in the EPUB and PDF.
 
+## Craft references
+
+[`craft/`](craft/) holds research on how good books and chapters are made: [planning](craft/planning.md), [chapters](craft/chapters.md), [fiction](craft/fiction.md), [nonfiction](craft/nonfiction.md), [prose and revision](craft/prose-and-revision.md), [AI habits](craft/ai-habits.md) and [unverified lore](craft/unverified-lore.md). Each skill names the files a step needs; read those, at that step.
+
+They are defaults. **The voice guide and the author's choices win.** A reviewer mentions a departure once; after that it is the book's style. A sub-agent gets the files by path, along with the text.
+
 ## Rules for every skill
 
 1. **Never invent the author's life or views.** Experiences, opinions, results and credentials come from the author. A gap is a specific placeholder: `[Author: how did the first test fail?]`.

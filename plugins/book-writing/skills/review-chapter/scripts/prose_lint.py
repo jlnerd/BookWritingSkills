@@ -11,6 +11,18 @@ import sys
 
 PRONOUNS = {"i", "he", "she", "they", "he'd", "she'd", "they'd", "i'd"}
 
+# Feeling told through the body: a body part doing what feelings do, or a held or released breath.
+BODY = re.compile(
+    r"\b(?:throat|chest|stomach|gut|jaw|heart|pulse|breath|ribs|spine|shoulders|lungs)\b[^.!?]{0,25}?"
+    r"\b(?:tighten(?:ed|s)?|clench(?:ed|es)?|dropp?(?:ed|s)?|sank|sinks?|caught|catch(?:es)?|"
+    r"pound(?:ed|s)?|hammer(?:ed|s)?|lurch(?:ed|es)?|knot(?:ted|s)?|twist(?:ed|s)?|rac(?:ed|es)|"
+    r"flutter(?:ed|s)?|ach(?:ed|es))\b"
+    r"|\b(?:held|released|let out) (?:a|her|his|their|my) breath\b", re.I)
+# A sentence that ends on a comma and an "-ing" clause: ", leaving the room silent."
+TRAILING_ING = re.compile(r",\s+(?:\w+ly\s+)?([a-z]{2,}ing)\b[^,;:]*[.!?]?$")
+NOT_PARTICIPLES = {"anything", "during", "evening", "everything", "including", "morning", "nothing",
+                   "something", "spring", "string", "thing"}
+
 
 def paragraphs(text):
     text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
@@ -54,6 +66,8 @@ def measure(text, names):
     opening = [narration(p) for p in paras if not p.startswith(('"', "“"))]
     opening = [s[0] for s in opening if s]
     ands = [s for s, words in sents if words.count("and") >= 2]
+    body = [s for s, _ in sents if BODY.search(s)]
+    ing = [s for s, _ in sents if (m := TRAILING_ING.search(s)) and m[1] not in NOT_PARTICIPLES]
     return {
         "sentences": len(sents),
         "person": sum(person) / len(sents),
@@ -62,6 +76,10 @@ def measure(text, names):
         "paragraphs": sum(w[0] in who for _, w in opening) / max(1, len(opening)),
         "ands": len(ands) / len(sents),
         "and_text": ands,
+        "body": len(body) / len(sents),
+        "body_text": body,
+        "ing": len(ing) / len(sents),
+        "ing_text": ing,
     }
 
 
@@ -76,6 +94,11 @@ def warnings(chapter, samples):
         out.append(("narration paragraphs opening with a person", f"{chapter['paragraphs']:.0%}", []))
     if chapter["ands"] > max(0.08, 2 * (samples["ands"] if samples else 0)):
         out.append(("sentences with two or more 'and'", f"{chapter['ands']:.0%}", chapter["and_text"]))
+    for key, floor, label in (("body", 0.03, "feeling told through the body"),
+                              ("ing", 0.08, "sentences ending on an '-ing' clause")):
+        # At least three, so one in a short sample never warns.
+        if len(chapter[f"{key}_text"]) >= 3 and chapter[key] > max(floor, 2 * (samples[key] if samples else 0)):
+            out.append((label, f"{chapter[key]:.0%}", chapter[f"{key}_text"]))
     return out
 
 
@@ -97,7 +120,8 @@ def main(argv=None):
     print(f"{'':22}{'chapter':>9}{'samples':>9}")
     for label, key, fmt in (("narration sentences", "sentences", "d"), ("person openers", "person", ".0%"),
                             ("most in 10", "window", "d"), ("paragraph openers", "paragraphs", ".0%"),
-                            ("two or more 'and'", "ands", ".0%")):
+                            ("two or more 'and'", "ands", ".0%"),
+                            ("body-told feeling", "body", ".0%"), ("trailing '-ing'", "ing", ".0%")):
         base = format(samples[key], fmt) if samples else "-"
         print(f"{label:22}{format(chapter[key], fmt):>9}{base:>9}")
     found = warnings(chapter, samples)

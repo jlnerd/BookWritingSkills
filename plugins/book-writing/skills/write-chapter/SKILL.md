@@ -20,6 +20,10 @@ Ask 3 to 6 questions, the kind that bring out things only the author knows:
 - What do people usually misunderstand here?
 - What must this chapter make the reader feel or be able to do?
 - For a story: what does each person in the scene want, and what are they hiding?
+- What odd, specific detail do you remember or picture: a name, an object, something someone said?
+- What would surprise even you here?
+
+The author's particulars are the best defence against prose that could be anyone's.
 
 Ask them with `AskUserQuestion`, as [the book repo rules](../../references/book-repo.md) describe, never as a list in chat. Follow up on the most interesting answer. Save the answers in the brief, in the author's own words.
 
@@ -31,20 +35,34 @@ Research what the chapter needs. Open and read each source, then add its claims 
 
 ## 3. Plan the chapter
 
-Write a short plan: the opening, each section or scene with its purpose, the turn, and the ending. Check it against the chapter's job and arcs in the outline.
+Read [chapters](../../references/craft/chapters.md), [AI habits](../../references/craft/ai-habits.md), and [fiction](../../references/craft/fiction.md), [nonfiction](../../references/craft/nonfiction.md) or both, as the chapter needs.
 
-- **A scene** needs someone who wants something, something in the way, and a change by the end. Choose whose eyes we see it through, and write down what they **want**, what they **fear** and what they **get wrong**. Someone working alone needs this most, or the scene becomes a list of actions.
-- **An explanation** needs a question the reader already cares about, a concrete example before the general rule, and one good analogy whose limits you admit.
+Write a short plan: the opening, each section or scene with its purpose, the turn, the ending, and what is different by the end. Check it against the chapter's job and arcs in the outline.
+
+- **Opening and ending:** choose a type for each, unlike the last three chapters'.
+- **A scene** needs someone who wants something, something in the way, and a change by the end. Choose whose eyes we see it through, and write down what they **want**, what they **fear** and what they **get wrong**. Someone working alone needs this most, or the scene becomes a list of actions. Say how the scene's question is answered ("yes, but", "no, and worse") and where the reaction falls.
+- **An explanation** needs a question the reader already cares about, a concrete example before the general rule, and one good analogy whose limits you admit. Say what the reader can't know yet.
+- **Memoir:** note what the one living it doesn't know and the narrator does.
+- **The obvious choice:** write down the most predictable version of the turn and the ending. Then decide on purpose whether to use it.
+- **The first or last chapter** of the book has its own checks in [chapters](../../references/craft/chapters.md).
 
 Show the author the plan as an HTML page, as [the book repo rules](../../references/book-repo.md) describe, and agree it before drafting. Save it in the brief. If the interview shows the outline is wrong for this chapter, say so now.
 
-## 4. Draft
+## 4. Draft and self-revise
 
 - Reread the approved passages in `voice.md` immediately before writing.
 - Use the author's stories and phrases from the brief. They are the best material you have.
-- Start where it gets interesting. End when it's done, without a summary.
-- Vary how chapters open and close. Look at the last three.
-- Write the whole draft, then revise it once from the top: cut anything the reader would skip.
+- Start where it gets interesting, and don't stop to polish the opening.
+- End when it's done. Fiction and most memoir don't sum up; technical and argument books may open with an overview and close with a recap.
+- Write the whole draft before changing any of it.
+
+Then revise it, big things first, using [prose and revision](../../references/craft/prose-and-revision.md):
+
+1. **Reverse outline** the draft: 5 to 10 words per paragraph or scene. Fix what says nothing or comes out of order.
+2. Cut whatever the chapter survives without, and anything the reader would skip.
+3. Is the real opening on page two? Did the chapter end before the last lines?
+4. Delete sentences that state the theme. Check the other habits of the story in [AI habits](../../references/craft/ai-habits.md).
+5. Sentences last.
 
 Save it in `chapters/`, with title, number and status in the frontmatter, and update `reference.md`.
 
