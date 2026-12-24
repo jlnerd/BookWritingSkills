@@ -31,7 +31,8 @@ The title page hooks a reader the way the back of a printed book does. Its text 
 - **No spoilers.** Give away nothing past the first real turn, and never the ending.
 - **Honest.** Promise only what the outline and chapters deliver. No invented praise, sales claims or author credentials.
 - **Makes sense cold.** Every name and thing is introduced, and the stakes are plain.
-- **Reviewed before the author sees it.** Automatically give a **fresh sub-agent on Opus** (`model: "opus"`) only the text, as someone browsing a bookshop who knows nothing: it lists what they can't understand and offers a better version. Fix what holds up, checking its facts against the outline, then present the draft to the author. Do this for every new or changed version.
+- **Every step follows.** A reader must be able to say why the characters would do what the cover asks about. Never lean on something only you know from the outline, such as that a thing is alive or intelligent. If the reason is a later reveal, ask the author how much to give away: offer versions that reveal less and more.
+- **Reviewed before the author sees it.** Automatically give a **fresh sub-agent on Opus** (`model: "opus"`) only the text, as someone browsing a bookshop who knows nothing: it lists what they can't understand, says why the characters would act (or that the text gives no reason), names any leap the text doesn't earn, and offers a better version. Fix what holds up, checking its facts against the outline, then present the draft to the author. Do this for every new or changed version.
 - **Kept current.** Draft it once the promise and outline are approved. After every chapter's sign-off, check it against what was actually written (names, tone, stakes, promises) and refine it.
 
 ## reference.md
