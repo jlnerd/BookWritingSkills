@@ -53,3 +53,19 @@ The author found the lemon-tree memory disconnected. Both first reviewers had fl
 | "So it isn't a mind" | Given a prompt |
 | The power budget | Given a prompt and a response |
 | The opening line | Given a prompt |
+
+## Redraft: what the characters can know
+
+| Finding | Action |
+| --- | --- |
+| Crew assume a mind before any evidence | Replanned and redrafted |
+| "Now" did not follow from the figures | Shove set at fourteen months before a pass |
+| Unseen mass, accuracy and thrown-in orbit never raised | Each raised and answered |
+| Null result proved nothing | The test is now for light beside the rock |
+| Held pulses and brightening ignored | Characters react |
+| Second-pulse test did not work | Three lengthening gaps; a fourth would mean counting |
+| Stakes of the ending unclear | The giant planet introduced; consequence said aloud |
+| "It didn't click" (in the agreed plan) | Cut on a reviewer's finding |
+| Rock's ejection doubtful | Softened to missing the giant planet; not calculated |
+
+Reviewers: an outsider, a line editor on Opus, then a fresh outsider. The last clarity edits were not reviewed again.

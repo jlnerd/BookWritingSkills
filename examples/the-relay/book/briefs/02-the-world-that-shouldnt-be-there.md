@@ -36,3 +36,14 @@
 ## Claims the chapter leans on
 
 Checked 2026-12-24. The relay is a published proposal ([Korycansky, Laughlin and Adams](https://arxiv.org/pdf/astro-ph/0102126), read in full) that needs constant course corrections, so the thinker has to be aiming the rock. My research agent's estimate: tens of thousands to hundreds of thousands of passes, about 5 to 50 million years. Say "millions of years", give no count, and say the world was lowered toward the star. A change of a few centimeters a second a year out moves the rock about a world's width (the agent's estimate). Shards of many spacings can answer many colors; growing new ones overnight would be invented, so the plan doesn't use it.
+
+## Replan, 2026-12-24
+
+The author found that the crew talk as if they already know a mind is steering. Agreed: they are forced to wonder, by the end only; the thinker passages stay.
+
+1. Run the world backward; a curiosity until the shove turns out to be needed.
+2. Rule out guesses, resonance to sunlight, unseen mass included.
+3. Ruth's shards, with doubts about the sample.
+4. Test: the shove is due now. Nothing by the rock; the light is by the ship.
+5. Dele asks, badly. Ruth refuses it. Tove cares only where the light is.
+6. Dele caps the laser.
