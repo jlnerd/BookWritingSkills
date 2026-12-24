@@ -18,6 +18,7 @@ It brings in [`aifactory-base`](https://github.com/jlnerd/AiFactory-BaseSkills),
 
 - `book-wayfinder`: runs the book as a map of maps, one chapter at a time.
 - `book-plan`: interviews you, then writes the promise, main arcs and a light outline.
+- `book-cover`: draws the cover and title page, and lets you choose.
 - `book-voice`: finds the style by comparing samples until one feels right.
 - `write-chapter`: interview, research, draft, review, publish.
 - `review-chapter`: independent reviewers for voice, reader, and truth and consistency.

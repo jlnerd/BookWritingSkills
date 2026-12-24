@@ -56,6 +56,7 @@ export default defineConfig({
   },
   transformPageData(page) {
     const name = /^chapters\/(.+)\.md$/.exec(page.relativePath)?.[1]
+    if (name) page.frontmatter.byline = book.author
     if (name) page.frontmatter.recording = recording(name)
   },
   themeConfig: {

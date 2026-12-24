@@ -2,7 +2,10 @@
 
 Every skill in this plugin reads and writes these files. Each chapter is written in a fresh session, so anything a later chapter must know has to be in one of them.
 
+The reading site and chapters live in `docs/`; the working files live in `book/`. Skills that name `plan/`, `voice.md`, `reference.md`, `briefs/`, `reviews/` or `audio/` mean the copy under `book/`, and `chapters/` means `docs/chapters/`.
+
 ```
+docs/index.md         # the book's home page: the back cover
 book.yml              # title, author, kind, reader, site address, formats, draft or final, chapters signed off
 plan/promise.md       # what the book promises its reader; approved by the author
 plan/outline.md       # the main arcs, then a short sketch of each chapter; updated after every sign-off
@@ -16,6 +19,17 @@ audio/scripts/NN.md   # narration script for one chapter
 ```
 
 `kind` in `book.yml` is free text ("popular science", "memoir", "space opera"). It is a hint, not a mode: apply whatever checks the text in front of you needs.
+
+## The back cover
+
+The home page hooks a reader the way the back of a printed book does.
+
+- **100 to 200 words**, in the book's voice: the situation, what is at stake, and the question that makes someone start chapter 1.
+- **No spoilers.** Give away nothing past the first real turn, and never the ending.
+- **Honest.** Promise only what the outline and chapters deliver. No invented praise, sales claims or author credentials.
+- **Makes sense cold.** Every name and thing is introduced, and the stakes are plain.
+- **Reviewed before the author sees it.** Automatically give a **fresh sub-agent on Opus** (`model: "opus"`) only the text, as someone browsing a bookshop who knows nothing: it lists what they can't understand and offers a better version. Fix what holds up, checking its facts against the outline, then present the draft to the author. Do this for every new or changed version.
+- **Kept current.** Draft it once the promise and outline are approved. After every chapter's sign-off, check it against what was actually written (names, tone, stakes, promises) and refine it.
 
 ## reference.md
 
@@ -48,6 +62,10 @@ An outline, chapter plan, voice samples or review findings are **never only past
 - delivered with `SendUserFile` (`display: render`). If that tool is not available, give a private artifact link, or the file's full path.
 
 Then say in a line or two what it holds, and ask the question with `AskUserQuestion`. The question must make sense on its own.
+
+## The author's name
+
+The author's name, from `book.yml`, is always on the cover, the title page and **at the top of every chapter**, on the site and in the EPUB and PDF.
 
 ## Rules for every skill
 

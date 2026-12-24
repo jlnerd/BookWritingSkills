@@ -1,6 +1,6 @@
 # How it works
 
-1. **Plan.** `book-plan` interviews you, tests the idea, and writes a promise, a few main arcs and a short sketch of each chapter. You approve it.
+1. **Plan.** `book-plan` interviews you, tests the idea, and writes a promise, a few main arcs and a short sketch of each chapter. You approve it, and then a back-cover page to hook readers, which is rechecked after every chapter.
 2. **Find the voice.** `book-voice` writes the same moment several ways. You pick.
 3. **Give the go.** `book-wayfinder` opens the book map, and a map for chapter 1.
 4. **For each chapter:** a short interview and a plan you approve, then drafting, review, and publishing to the reading site.
