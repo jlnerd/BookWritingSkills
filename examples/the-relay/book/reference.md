@@ -10,20 +10,30 @@
 
 - A white dwarf of 0.6 solar masses, shining at about a thousandth of the Sun's output.
 - A disc of layered crystal shards, light-hours across. Light passing between them is the thinker's thought.
-- An ocean moon the size of Europa, now orbiting as a small world, carried in from about 5 AU to near 0.02 AU.
+- An ocean moon the size of Europa, now orbiting as a small world, carried in from about 5 AU to about 0.035 AU.
 - A relay rock about the size of Ceres, passing once a century. A giant planet farther out takes up the energy.
 
 ## Claims
 
 | Claim | Status |
 | --- | --- |
-| About 18,000 passes, nearly two million years at one per century | Rough estimate made for this story (relative speed 10 km/s, 8 m/s gained per pass) |
+| Number of passes and elapsed time | **Invented.** An earlier estimate (18,000 passes) assumed too slow an encounter speed. Say "uncounted passes, millions of years" |
 | Asteroids can shift a planet's orbit by repeated passes | Published proposal, search summary read: arXiv astro-ph/0102126 |
 | Up to 97% of the galaxy's stars become white dwarfs | ESA estimate, search summary read: sci.esa.int 61343 |
 | WD 1856 b probably moved inward billions of years after its star died | ESA and NASA on Webb results, search summary read |
 | Computing is cheaper when it's cold | Disputed (arXiv 1902.06730). A character may believe it; another should push back |
 
 [Verify: open and read each source above before a chapter relies on it]
+
+## Facts set in chapter 1
+
+- The ping target is about two light-minutes away. The echo is 9 kHz wide against 4 MHz sent: a narrow-band reflector made of very many shards acting together, not one. Shard spacing is about half the laser wavelength.
+- Pings are cheap. There is one spare full-power shot of the drive laser.
+- The rock reaches the small world in about fourteen months. The survey has tracked it since arrival.
+
+| Claim | Status |
+| --- | --- |
+| A resonator's linewidth follows from its mirror losses and length, and a narrow line means light is held longer | Read: https://en.wikipedia.org/wiki/Fabry%E2%80%93P%C3%A9rot_interferometer |
 
 ## Promises
 
