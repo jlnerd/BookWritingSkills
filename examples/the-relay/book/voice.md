@@ -4,6 +4,7 @@ Quiet, close and exact. Big things seen by small, tired, decent people, with the
 
 ## Do
 
+- **Break up chains of actions.** After two or three, give a thought, a want, a worry or a wrong guess. Feelings still go unnamed. Vary how sentences and paragraphs begin.
 - **Stay close to one person, in past tense.** Dele, unless the chapter plan says otherwise. He notices objects before he notices feelings.
 - **Show the feeling through what hands do.** "looked at it, and rubbed it out with his thumb"
 - **Explain by having people watch something together.** Someone runs the model. Someone else says it's nothing.
@@ -78,5 +79,7 @@ Quiet, close and exact. Big things seen by small, tired, decent people, with the
 The author likes quiet and human, vast and calm, and dense and strange science fiction. General impressions, not researched: human-scale scenes carrying a large idea; scale stated plainly; trust in the reader.
 
 ## Changes
+
+- 2026-12-24: the author found chapter 1 full of "he did this, he did that". Added the rule on chains of actions. Samples unchanged.
 
 - 2026-12-24: chosen by the author from three samples, then tested on an explanation and a moment of awe.

@@ -14,3 +14,13 @@ Three fresh reviewers: voice, cold reader, physics and continuity.
 | Relay pass count too low; warm orbit too hot | Fixed in reference.md |
 | The shards must happen to match Dele's wavelength | Carry to chapter 2: the thinker listens across colors |
 | Thin sense of place and mission | Partly: one sentence. Author to judge |
+
+## Redraft, 2026-12-24
+
+Lint on the old draft: person openers 54% (samples 38%), 8 in 10, paragraphs 70%. Redraft before line edit: 15%, 3, 17%.
+
+Opus line editor, all applied: the decisive control test now states its result; the orbit check now makes sense; object-as-subject dodges, fragments and repeated gestures removed; shard-to-echo link and last image clarified.
+
+Three reviewers on the redraft. Fixed: a stray "A seventh"; ordinary dust echoes should be broadened by motion; layer spacing is half the wavelength in the material; the tail is now clearly in time; a redundant instrument test cut; Ruth's move to the floor.
+
+Rejected: removing every thought and want (the author asked for them). Carried to chapter 2: why only one patch behaves this way.
