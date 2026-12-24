@@ -7,6 +7,8 @@
 5. **Sign off.** You read it. Notes go to `revise-chapter`. The next chapter starts only after you say so.
 6. **Finish.** A whole-book read, then EPUB and print PDF if you want them.
 
+The planning, voice, writing, review and revision steps draw on research notes about how good books and chapters are made, including where AI prose tends to fail. Your own choices come first.
+
 Questions always arrive in a dialog, and anything you need to review arrives as a page you can open.
 
 > **Status:** early. The sample story is the first real use, and parts such as publishing and audio are still being tried.

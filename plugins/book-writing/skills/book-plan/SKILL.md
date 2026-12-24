@@ -21,9 +21,12 @@ Follow `plan-through-questioning` from `aifactory-base`: rounds of questions thr
 
 ## 2. Test the idea
 
-Before outlining, look for reasons it won't work:
+Read [planning](../../references/craft/planning.md). Before outlining, look for reasons it won't work:
 
-- Search for the closest existing books. List three to five that you confirmed exist, and what this one offers that they don't.
+- **Say it short.** Fiction: about 15 words, no names, who has most to lose and what they want. Nonfiction: "They say ___, but my experience tells me ___". A topic is not yet a story or an argument.
+- **Name one reader** and what they would be looking for. A technical book also gets a one-page reader profile with prerequisites and one level.
+
+- Search for the closest existing books. List three to five that you confirmed exist, each one's strength and weakness, and what this one offers that they don't. Look for both demand and a gap.
 - Name the strongest reason a reader would put it down.
 - Check there is a book's worth of material. If it is really an essay, say so.
 
@@ -31,20 +34,28 @@ Give the author the result plainly, even when it is unwelcome.
 
 ## 3. Structure
 
-Offer two or three different shapes, each with a few lines on how it would feel to read, and let the author choose. Then write the outline.
+Read [planning](../../references/craft/planning.md), [chapters](../../references/craft/chapters.md), and [fiction](../../references/craft/fiction.md) or [nonfiction](../../references/craft/nonfiction.md) as the book needs. [Unverified lore](../../references/craft/unverified-lore.md) may prompt a question, nothing more.
 
-**Main arcs first.** An arc is anything that has to develop across chapters: a character's change, a relationship, a mystery, a line of argument, the reader's growing skill. Most books have two to five. For each, write where it starts, its two or three turning points, and where it ends.
+**Start from the material.** Put the author's stories, scenes, findings and images one to a line and see which belong together. Then offer two or three different shapes that hold them, each with a few lines on how it would feel to read, and let the author choose. At least one shouldn't rest on conflict or strict chronology. Then write the outline.
 
-**Then sketch each chapter in three or four lines:**
+**Main arcs first.** An arc is anything that has to develop across chapters: a character's change, a relationship, a mystery, a line of argument, the reader's growing skill. Most books have two to five. Settle where each **ends** before where it starts, then its two or three turning points. Ask what gets worse or harder at each, what chance or other people decide, and who else has a story of their own.
 
-- its job in one sentence;
+**Then sketch each chapter in four or five lines:**
+
+- its job in one sentence, and what is different when it ends;
 - the arcs it moves, and how far;
 - anything it must set up or pay off;
+- how it opens and how it ends, as types from [chapters](../../references/craft/chapters.md);
 - a rough length.
 
 Don't plan scenes, sections or examples yet. Give the next two or three chapters a little more detail than the rest, and mark guesses as guesses.
 
-**Test:** read only the one-sentence jobs, top to bottom. They should tell the story or make the argument. Cut or merge any chapter that doesn't move it along.
+**Test:**
+
+- Read only the one-sentence jobs, top to bottom. They should tell the story or make the argument. Cut or merge any chapter that doesn't move it along.
+- Read only the openings, then only the endings. Vary any run of the same type.
+- Is it too tidy: every thread resolved by the lead, every chapter closing neatly, no side story? Leave a loose thread where the book wants one.
+- Look hardest at chapter 1, chapter 2 and the last.
 
 ## 4. Approve and save
 

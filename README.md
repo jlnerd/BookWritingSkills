@@ -21,9 +21,13 @@ It brings in [`aifactory-base`](https://github.com/jlnerd/AiFactory-BaseSkills),
 - `book-cover`: draws the cover and title page, and lets you choose.
 - `book-voice`: finds the style by comparing samples until one feels right.
 - `write-chapter`: interview, research, draft, review, publish.
-- `review-chapter`: independent reviewers for voice, reader, and truth and consistency.
+- `review-chapter`: independent reviewers for structure, reader, voice, and truth, then a line edit.
 - `revise-chapter`: applies your notes and follows their effects into other chapters.
 - `publish-book`: the reading site as you write, and EPUB and print PDF at the end.
+
+## Craft references
+
+The writing skills draw on [research notes about books and chapters](plugins/book-writing/references/craft), with a link for each sourced point and unverified lore kept apart. They are defaults: your voice guide and choices win.
 
 ## License
 

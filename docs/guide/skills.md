@@ -7,7 +7,7 @@
 | `book-cover` | Draws original cover art and the title page. |
 | `book-voice` | Finds the style by comparing samples. |
 | `write-chapter` | Interview, research, draft, review, publish. |
-| `review-chapter` | A repetition check and an Opus line editor, then independent reviewers for voice, reader, and truth and consistency. |
+| `review-chapter` | Structure and reader reviewers, then voice and truth, then a repetition check and an Opus line editor. |
 | `revise-chapter` | Applies your notes and follows their effects. |
 | `publish-book` | The reading site as you write, and EPUB and print PDF at the end. |
 

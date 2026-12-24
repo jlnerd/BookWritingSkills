@@ -10,15 +10,21 @@ Read [the book repo rules](../../references/book-repo.md), the chapter, `voice.m
 
 ## 1. Understand the notes
 
-Notes describe a symptom, and the cause is often elsewhere. "This drags" may mean the previous section already made the point.
+Read [prose and revision](../../references/craft/prose-and-revision.md) and [chapters](../../references/craft/chapters.md); add [fiction](../../references/craft/fiction.md) or [nonfiction](../../references/craft/nonfiction.md) if the note is about scenes or explanation.
 
-Sort them into **text** (this passage), **chapter** (its shape), and **book** (the outline, voice or facts). Ask only when two notes conflict, or when one would change the outline. Otherwise decide, and say what you decided.
+Notes describe a symptom, and the cause is often elsewhere. "This drags" may mean the previous section already made the point. An ending or turn that fails usually went wrong further up. Trust where the reader stumbled more than the fix they propose, except when the author asks for that fix.
+
+Before editing, write down what is wrong and at what level: **text** (this passage), **chapter** (its shape), or **book** (the outline, voice or facts). Ask only when two notes conflict, or when one would change the outline. Otherwise decide, and say what you decided.
 
 ## 2. Revise
 
-- Make the changes in one pass, then reread the whole chapter so the new parts don't show.
+- Largest problems first, with two or three aims per pass.
+- If a fix won't come, go back to the wrong turning: change the opening, viewpoint, tense or distance, or cut the scene and see what is missed.
+- Then reread the whole chapter so the new parts don't show.
 - Leave alone what the author didn't mention, unless a change breaks it.
 - Keep the author's own edits word for word. If one introduces an error, point it out instead of undoing it.
+- Check that the passages on the protect list in `reviews/` survived.
+- Compare with the approved samples in `voice.md`: repeated rewriting tends to pull prose back to the average. *(inference)* [AI habits](../../references/craft/ai-habits.md) lists what creeps in.
 
 ## 3. Follow the effects
 
