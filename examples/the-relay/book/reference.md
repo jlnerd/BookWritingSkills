@@ -18,8 +18,8 @@
 | Claim | Status |
 | --- | --- |
 | Number of passes and elapsed time | **Invented.** An earlier estimate (18,000 passes) assumed too slow an encounter speed. Say "uncounted passes, millions of years" |
-| Asteroids can shift a planet's orbit by repeated passes | Published proposal, search summary read: arXiv astro-ph/0102126 |
-| Up to 97% of the galaxy's stars become white dwarfs | ESA estimate, search summary read: sci.esa.int 61343 |
+| Asteroids can shift a planet's orbit by repeated passes | Published proposal with constant course corrections, read in full: https://arxiv.org/pdf/astro-ph/0102126 (chapter 2) |
+| Up to 97% of the galaxy's stars become white dwarfs | ESA estimate, search summary read: sci.esa.int 61044, part read |
 | WD 1856 b probably moved inward billions of years after its star died | ESA and NASA on Webb results, search summary read |
 | Computing is cheaper when it's cold | Disputed (arXiv 1902.06730). A character may believe it; another should push back |
 
@@ -35,7 +35,18 @@
 | --- | --- |
 | A resonator's linewidth follows from its mirror losses and length, and a narrow line means light is held longer | Read: https://en.wikipedia.org/wiki/Fabry%E2%80%93P%C3%A9rot_interferometer |
 
+## Facts set in chapter 2
+
+- The fat planet farther out takes up the energy. Each pass changes the little world's orbit by a hair; the move inward took millions of years. No pass count.
+- The world cannot have formed where it is: the star's giant phase would have swallowed it.
+- The rock is kept on course by light from the disc, a few centimeters a second, about a year before each pass. That push is due now.
+- Without it, the pass in fourteen months (chapter 1's near miss) is close enough to throw the **rock** off for good. The world's orbit hardly changes.
+- Patches of the disc hold different spacings. Dele's patch was already listening in his color.
+- The disc took Dele's pulse for someone like itself, still holds it, and is turning toward him. He has capped his laser.
+
 ## Promises
 
 - The rock on an aimed path (chapter 1), explained in 2, resolved in 3.
 - The one spare pulse (chapter 1), spent in 3.
+- The disc holds whatever it is given (chapter 2): how a pulse can carry the correction in 3.
+- Dele's second pulse, worked out and not sent (chapter 2).

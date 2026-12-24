@@ -1,0 +1,41 @@
+# Review of chapter 2
+
+First chapter reviewed with the new order: structure and reader, then voice and truth, then the line edit.
+
+## Protect list
+
+- "Every time round... nobody steering" material: the bend that keeps the rock coming.
+- The thinker's lines.
+- "He saw where she was going and got there first, because he wanted it to be somewhere else."
+
+## Structure and reader
+
+| Finding | Action |
+| --- | --- |
+| Never said that a push is due now | Fixed |
+| A replaying loop cannot make the orbit grow; direction of time unclear | Fixed |
+| "Every time" had no source: the crew only just arrived | Fixed: the bend is what her model needs, and the world cannot have formed there |
+| Why not resonance | Fixed: one exchange |
+| Ping-to-silence link missing; capping changed nothing visible | Fixed: it holds his pulse and waits |
+| Spare shot not named | Fixed |
+| Light push: how much energy | Partly: left to the disc, no number |
+
+## Voice and truth
+
+| Finding | Action |
+| --- | --- |
+| A close pass cannot visibly bend the world's orbit; it throws the rock off | Fixed: the biggest change of this review |
+| She could not measure a missing push this soon | Fixed: it is a forecast |
+| Star at 5 AU is far brighter than "one of the brighter ones" | Fixed here. The approved "Explaining" sample in voice.md still has the old line: author to decide |
+| Ruth answered a thought never spoken | Fixed |
+| A star is not one color | Fixed: "someone like itself" |
+| Why only one patch | Fixed: it was already listening there (invented) |
+| Chapter 3 needs a way for a pulse to carry an instruction | Fixed: it holds what it is given |
+| Thinker had "me" and four sentences | Fixed |
+| Cut "He saw where she was going" | Rejected: on the protect list |
+
+## Line edit
+
+Eight findings from the Opus editor, applied, except cutting Tove's "That's the last time", kept so the stakes are unmistakable. Then five sentences recast, because narration still opened on a person far more than the approved samples.
+
+Not verified: no orbit was integrated; the sizes are order-of-magnitude estimates. An AI review finding nothing more does not mean the chapter is good.
