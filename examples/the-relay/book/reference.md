@@ -46,6 +46,14 @@
 
 **What the crew believes:** nothing is settled. Dele has asked whether the disc was distracted by his pulse; Ruth rejects it; Tove cares only that the light is in the wrong place. The thinker's intent is known to the reader alone.
 
+## Facts set in chapter 3
+
+- The disc continues a pattern of gaps, lengthening or shrinking. The crew are now sure it is a mind.
+- The spare shot, lit beside the rock, turned the disc's attention there. The rock is back on course.
+- Waiting three weeks to confirm it left the ship short of the way home. The disc recharged it through its collectors, past what they had spent.
+- They never told it their names.
+- Other dead stars flash. Their light left before the survey did, so they are not replies to it.
+
 ## Promises
 
 - The rock on an aimed path (chapter 1), explained in 2, resolved in 3.
