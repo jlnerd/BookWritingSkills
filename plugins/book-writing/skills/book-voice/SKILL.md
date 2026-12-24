@@ -37,7 +37,8 @@ For genres, note what readers expect and which clichés are worn out.
    Show the three in an HTML page, as [the book repo rules](../../references/book-repo.md) describe.
 3. Ask which is closest, then what to keep, lose or borrow from the others.
 4. Repeat with a new round until the author says it feels right. Change one or two things per round.
-5. **Test the winner on a different kind of passage**, such as a hard explanation or a tense scene. A voice that works only once isn't settled.
+5. **Test the winner on a different kind of passage**, such as a hard explanation or a tense scene. A voice that works only once isn't settled. Always include a scene of 400 words or more with one person working alone: short samples hide repetitive action-by-action prose.
+6. Run `review-chapter`'s `prose_lint.py` on the samples and show the author the numbers beside them.
 
 The choice is the author's. Never pick for them.
 

@@ -33,7 +33,7 @@ Research what the chapter needs. Open and read each source, then add its claims 
 
 Write a short plan: the opening, each section or scene with its purpose, the turn, and the ending. Check it against the chapter's job and arcs in the outline.
 
-- **A scene** needs someone who wants something, something in the way, and a change by the end. Choose whose eyes we see it through.
+- **A scene** needs someone who wants something, something in the way, and a change by the end. Choose whose eyes we see it through, and write down what they **want**, what they **fear** and what they **get wrong**. Someone working alone needs this most, or the scene becomes a list of actions.
 - **An explanation** needs a question the reader already cares about, a concrete example before the general rule, and one good analogy whose limits you admit.
 
 Show the author the plan as an HTML page, as [the book repo rules](../../references/book-repo.md) describe, and agree it before drafting. Save it in the brief. If the interview shows the outline is wrong for this chapter, say so now.

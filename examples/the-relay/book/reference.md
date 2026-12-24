@@ -27,7 +27,7 @@
 
 ## Facts set in chapter 1
 
-- The ping target is about two light-minutes away. The echo is 9 kHz wide against 4 MHz sent: a narrow-band reflector made of very many shards acting together, not one. Shard spacing is about half the laser wavelength.
+- The ping target is about two light-minutes away. The echo is 9 kHz wide against 4 MHz sent: a narrow-band reflector made of very many shards acting together, not one. The layers **inside** a shard are spaced about half the laser wavelength as it runs in the stone.
 - Pings are cheap. There is one spare full-power shot of the drive laser.
 - The rock reaches the small world in about fourteen months. The survey has tracked it since arrival.
 

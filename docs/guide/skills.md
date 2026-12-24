@@ -6,7 +6,7 @@
 | `book-plan` | Interviews you, then writes the promise, arcs and outline. |
 | `book-voice` | Finds the style by comparing samples. |
 | `write-chapter` | Interview, research, draft, review, publish. |
-| `review-chapter` | Independent reviewers for voice, reader, and truth and consistency. |
+| `review-chapter` | A repetition check and an Opus line editor, then independent reviewers for voice, reader, and truth and consistency. |
 | `revise-chapter` | Applies your notes and follows their effects. |
 | `publish-book` | The reading site as you write, and EPUB and print PDF at the end. |
 

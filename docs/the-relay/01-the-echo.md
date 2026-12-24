@@ -1,78 +1,66 @@
 ---
 title: The Echo
-target_words: 800
+target_words: 850
 draft: true
 ---
 
 # The Echo
 
-Dele ran it a third time because Tove was asleep and there was nobody to tell him to stop.
+The third run was the one that should have sent him to bed. Tove was asleep, and there was nobody else to send him.
 
-The cabin was dark except for the panel, and quiet enough to hear the coolant tick. The disc round the dead star lay across the window. He put the ping into a patch of it two light-minutes off. He ate half a biscuit. Four minutes later it came back, thinner than he had sent it.
+Apart from the panel the cabin was dark, and the coolant ticked. The disc filled the window from side to side, a dim band round a dead star. Dele put the ping into a patch of it two light-minutes off and ate half a biscuit while he waited. Four minutes, out and back.
 
-He'd built that laser. He knew its faults the way you know a family car: a slight smear to the red, worse when the housing was cold. Everything it touched came home with the smear still on it. This had none. Someone had taken his light, cleaned it, and handed it back.
+What came home was thin. Thin was fine, since dust is a poor mirror. Clean was the trouble. That laser was his, and he knew its faults the way you know a family car: a slight smear to the red, worse when the housing was cold. Dust in orbit is moving, so whatever it returned came home wider, with the smear buried somewhere inside. This had come back narrow as a wire, and no smear at all.
 
-He wrote *instrument error* in the log, looked at it, and rubbed it out with his thumb.
+*Instrument error*, he wrote in the log, and hoped so. An instrument could be opened. He'd have the lid off by six, find something loose, and never have to mention it to anyone.
 
-The smear was still there on the way out; the monitor at the port showed it. He warmed the housing and watched it shrink, the way it should, and fired again. He fired a third time, because he had a rule about threes.
+At the port the monitor still showed the smear going out. A warmer housing shrank it exactly as it should. He sent three more pulses, because one was luck and two was an argument. They left the ship four megahertz wide. They came back at nine kilohertz, and every echo went on arriving, faintly, long after his pulse should have been over, as light does when something has held on to it. By the third he was leaning toward the screen.
 
-All of them came back clean. Four megahertz wide going out, nine kilohertz wide coming home, weak, with a long soft tail behind each one.
+Under a square of black cloth the detector returned exactly what he fed it, smear and all. That left the dust, or some fault he hadn't thought of. He badly wanted the fault. A fault would follow him anywhere he pointed, so he took the cloth off and aimed fifteen degrees along the disc. If that came back clean too, he could stand it, and go to bed.
 
-He checked the date on the software. He covered the port with a square of black cloth and fired into it, and the detector gave him back his own pulse, smear and all.
+Four minutes. The other half of the biscuit sat on his knee.
 
-So it wasn't inside the ship.
+It came back wide with the motion of the dust, and inside it, once he dug, was the smear, the one he had been cursing since the shakedown flight. He looked at *instrument error* in the log and couldn't think what to put instead.
 
-He peeled off the cloth, swung the pointing fifteen degrees to a stretch of disc that looked no different from the first, and fired once more.
-
-It came back with the smear.
-
-He sat looking at it. After a while he picked up the pencil, and then he put it down.
-
-"You're up," said Ruth, from the hatch. She had her sleeve pushed to the elbow and ink on her wrist, and she was holding the sample case level in both hands.
+"You're up," said Ruth from the hatch. There was ink on her wrist, and she carried the sample case level, the way people carry soup.
 
 "Look at this," he said.
 
 "You look at this."
 
-She clipped the case under the scope and turned the screen toward him. The shard was the size of a fingernail, caught by the sampler on the way in. Edge on, it was striped, fine and grey, all the way through.
+The shard under the scope was no bigger than a fingernail, something the sampler had swept up on the way in. Edge on, it was striped, fine and grey, all the way through.
 
-"Sedimentary," said Dele.
+"Sedimentary," said Dele, who wanted very much for it to be.
 
-"Look." She ran a line across the stripes and the trace came out as a comb, tooth after tooth at the same height and the same spacing, and it went on off the side of the screen. She read him the spacing. He knew the number before she finished: half his laser's wavelength, near enough.
+"Look." Her trace came out as a comb, tooth after tooth at one height and one spacing, running off the side of the screen. She began to read him the spacing, and he could have finished it for her. Half his laser's wavelength, as it would run inside the stone, near enough.
 
-"I've grown things," she said. "They don't come out like that." She peeled a label from the roll and wrote the time on it and the bearing, and pressed it to the case with her thumb, smoothing it twice. Then she looked at his screen. "Is that nine kilohertz? Off dust?"
+"I've grown things," said Ruth. "They don't come out like that." She wrote the time and bearing on a label and smoothed it onto the case, then smoothed it again. Then she saw his screen. "Is that nine kilohertz? Off dust?"
 
-"From over there."
+"From over there." He pointed at the window, then nodded at the shard. "One of those wouldn't clean it. You'd need a great many, all holding still."
 
-"Only from there?"
+Ruth looked from the case to the window, and sat down on the floor with the case on her knees.
 
-He nodded. "One of these couldn't. It'd take a great many, all holding still."
+Tove came through at five, hair flat on one side, and asked whether either of them had slept. She didn't wait to be lied to. She moved his cup off the panel and went straight to the power budget, and Dele knew which line she was checking. Pings cost nothing. A full shot from the drive laser cost plenty, and they carried exactly one more than it would take to get home.
 
-Ruth sat down on the deck with the case in her lap.
-
-Tove came through at five with her hair flat on one side.
-
-"Did either of you sleep," she said. She moved Dele's cup off the panel, read the power budget, and tapped the line at the bottom. Pings cost nothing. A full-power shot from the drive laser cost plenty, and they had one more of those than they needed to get home. "That stays there."
+"That stays there," she said, with a fingernail on the line.
 
 "I might want it."
 
 "I'm sure you might."
 
-She pulled up the navigation plot to check the drift overnight. He watched her frown, then watched her zoom.
+The overnight drift check should have taken her a minute. At five minutes she was still zoomed in on a rock out past the thick of the disc, something like a thousand kilometers across. The survey had been catching it since the first day, and no one had thought to ask where it was going.
 
-It was a rock, a big one, far out past the thick of the disc, something like a thousand kilometers across. The survey had been catching it since the first day. No one had asked it to run the track forward.
-
-Tove asked. The line went in and passed very close to the small dark world they'd logged on arrival, fourteen months from now. She nudged the rock's speed and heading by as much as the tracking could be wrong, and ran it again. She did this several more times, without sitting down.
+It would pass the small dark world they'd logged on arrival, fourteen months from now, and miss it by less than the world's own width. Dele waited for her to find the mistake. She pushed the speed as far as the tracking could be wrong, then the heading. The miss got a little wider or a little narrower. It was never a hit, and it was never wide. She cleared everything and typed the numbers in again by hand, which she never did.
 
 "That's lucky," said Ruth from the floor.
 
-Tove ran it once more.
+She ran it a seventh time.
 
-"It looks aimed," she said.
+"It looks aimed," said Tove.
 
-Dele had turned back to the window. The disc lay across it as it had every night, a dim even band. There was a place in it, about where he'd pointed the first time, that was brighter than he remembered. While he was deciding whether he did remember, the brightness moved. It went out from that spot both ways along the band, slowly.
+Dele turned to the window, mostly so as not to see her face. The disc was where it was every night. Somewhere near where he'd first pointed there was a brighter place. At this hour he might be inventing it. He tried to remember how the band had looked at midnight, and while he was trying, the bright place grew. It went out along the disc both ways, slowly.
 
-"Tove," he said. "Don't touch the lights."
+"Tove," he said. "Leave the lights off."
 
 ·
 
