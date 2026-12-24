@@ -1,7 +1,6 @@
 ---
 title: The Echo
 target_words: 850
-draft: true
 ---
 
 # The Echo
