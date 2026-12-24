@@ -1,4 +1,19 @@
+import { createHash } from 'node:crypto'
+import { existsSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { defineConfig } from 'vitepress'
+
+const docs = join(import.meta.dirname, '..')
+
+// The player for a chapter page. A recording of older text is labelled, never hidden.
+function recording(page: string) {
+  const name = /^the-relay\/(\d+-.+)\.md$/.exec(page)?.[1]
+  const at = join(docs, 'public/audio', name ?? '')
+  if (!name || !existsSync(`${at}.mp3`) || !existsSync(`${at}.json`)) return undefined
+  const body = readFileSync(join(docs, page), 'utf8').replace(/\r\n/g, '\n').replace(/^---\n[\s\S]*?\n---\n/, '').trim()
+  const made = JSON.parse(readFileSync(`${at}.json`, 'utf8'))
+  return { src: `/audio/${name}`, current: made.text_sha256 === createHash('sha256').update(body).digest('hex') }
+}
 
 export default defineConfig({
   base: '/BookWritingSkills/',
@@ -6,6 +21,9 @@ export default defineConfig({
   title: 'BookWritingSkills',
   description: 'Claude Code skills for writing a book with you, one chapter at a time.',
   cleanUrls: true,
+  transformPageData(page) {
+    page.frontmatter.recording = recording(page.relativePath)
+  },
   themeConfig: {
     nav: [
       { text: 'How it works', link: '/guide/how-it-works' },
@@ -23,6 +41,7 @@ export default defineConfig({
       ] },
     ],
     outline: false,
+    draft: false,
     search: { provider: 'local' },
     socialLinks: [{ icon: 'github', link: 'https://github.com/jlnerd/BookWritingSkills' }],
   },

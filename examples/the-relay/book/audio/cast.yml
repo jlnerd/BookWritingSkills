@@ -1,0 +1,11 @@
+# Provisional: chosen by Claude so chapter 1 could be recorded. The author has not picked these.
+engine: kokoro
+model: kokoro-v1.0
+narrator: { voice: bf_emma }
+characters:
+  Dele: { voice: am_michael }
+  Ruth: { voice: af_heart }
+  Tove: { voice: bf_isabella }
+  Thinker: { voice: am_onyx, speed: 0.85 }
+minor: narrator
+pronounce: {}
