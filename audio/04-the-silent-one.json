@@ -1,9 +1,9 @@
 {
-  "title": "Chapter 4: The Silent One",
+  "title": "Epilogue: The Silent One",
   "source": "docs/the-relay/04-the-silent-one.md",
   "script": "04-the-silent-one.md",
-  "seconds": 647.6,
-  "text_sha256": "fdc783013867865f17662c0b61e1ea8add31afaa66af9422e87aaf8a6b9c065e",
-  "script_sha256": "f7ba82a3918714b50c5aeb4097987f3c8f866e1d9400cbf92458f0a6d915744f",
+  "seconds": 663.1,
+  "text_sha256": "e727e40bf1cf7b127d9f17799674c3ea567ca39cb6d05171e31ece67c024adbe",
+  "script_sha256": "0a7b9004d15f68f1d994bd1b8220d218949401a9f3f7b5e1cac88fba86796efc",
   "cast_sha256": "d1ce8179bdbb36468825ba1d2b4c509a598927a80f86bbe816f7b40bbb94f83f"
 }
