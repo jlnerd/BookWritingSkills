@@ -47,6 +47,7 @@ Write a short plan: the opening, each section or scene with its purpose, the tur
 - **Memoir:** note what the one living it doesn't know and the narrator does.
 - **The obvious choice:** write down the most predictable version of the turn and the ending. Then decide on purpose whether to use it.
 - **The first or last chapter** of the book has its own checks in [chapters](../../references/craft/chapters.md).
+- **An ending** (the last chapter, or the last in a main character's view): read [endings](../../references/craft/endings.md) and put its before-drafting table in the plan.
 
 Show the author the plan as an HTML page, as [the book repo rules](../../references/book-repo.md) describe, and agree it before drafting. Save it in the brief. If the interview shows the outline is wrong for this chapter, say so now.
 

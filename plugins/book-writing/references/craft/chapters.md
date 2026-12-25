@@ -57,6 +57,8 @@ Openings to choose from, not repeating the last three *(inference)*: action, dia
 
 ## Last chapter of the book
 
+Read [endings](endings.md) before planning or reviewing it.
+
 - Give real closure in the last 10 to 20 pages; don't be clever with a cliffhanger. [Jellybooks interview](https://janefriedman.com/reader-analytics-jellybooks/)
 - Question a quiet-acceptance ending or an epilogue: both are AI defaults (see [ai-habits](ai-habits.md)).
 

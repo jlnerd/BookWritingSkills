@@ -15,3 +15,7 @@
 ## Rewrite, 2026-12-24
 
 The author found the dialogue abrupt and the chapters too short, and agreed: "full and connected" talk, about 3,000 words, and the added scenes on the rewrite plan. Plot and ending unchanged.
+
+## Ending, 2026-12-25
+
+The author found the chapter didn't conclude the characters' story or make clear they go home. Agreed: it ends underway for home, warm and settled, and pays off the three wants (a room to show people, a bench, rain).

@@ -45,7 +45,7 @@ Read [planning](../../references/craft/planning.md), [chapters](../../references
 - its job in one sentence, and what is different when it ends;
 - the arcs it moves, and how far;
 - anything it must set up or pay off;
-- how it opens and how it ends, as types from [chapters](../../references/craft/chapters.md);
+- how it opens and how it ends, as types from [chapters](../../references/craft/chapters.md), and for the ending, what becomes of each main character, by [endings](../../references/craft/endings.md);
 - its target length in words, checked against the lengths there, with a total for the whole work;
 - a rough length.
 
