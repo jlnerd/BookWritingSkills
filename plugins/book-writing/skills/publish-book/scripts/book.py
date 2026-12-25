@@ -96,8 +96,13 @@ def init(title: str, author: str) -> None:
     print("\n".join(made) or "nothing to create")
 
 
-def heading(stem: str, title: str) -> str:
-    """The heading of a chapter everywhere it appears: `Chapter 2: Title`, numbered by file name."""
+def heading(stem: str, title: str, meta: dict | None = None) -> str:
+    """The heading of a chapter everywhere it appears: `Chapter 2: Title`, numbered by file name.
+
+    A closing coda marked `epilogue: true` is `Epilogue: Title`.
+    """
+    if (meta or {}).get("epilogue"):
+        return f"Epilogue: {title}"
     number = re.match(r"(\d+)-", stem)
     return f"Chapter {int(number[1])}: {title}" if number else str(title)
 
@@ -145,7 +150,7 @@ def check(names: list[str]) -> tuple[list[str], list[str]]:
         if not meta.get("title"):
             errors.append(f"{path.stem}: no title in the front matter")
         elif number:
-            wanted = f"# {heading(path.stem, meta['title'])}"
+            wanted = f"# {heading(path.stem, meta['title'], meta)}"
             if text.split("\n", 1)[0].strip() != wanted:
                 errors.append(f"{path.stem}: the text must start with the heading “{wanted}”")
         if not words(prose):

@@ -73,7 +73,7 @@ A character knows only what they have seen, heard or could work out by then. The
 
 ## Chapter headings
 
-Every chapter file starts with `# Chapter N: Title`, where N is the file's number, and `title:` in its front matter holds the title alone. The page, the menu, the contents list, the EPUB and PDF, and the recording all say `Chapter N: Title`. `book.py check` refuses a chapter whose heading differs.
+Every chapter file starts with `# Chapter N: Title`, where N is the file's number, and `title:` in its front matter holds the title alone. The page, the menu, the contents list, the EPUB and PDF, and the recording all say `Chapter N: Title`. A short coda after the main characters' story ends may carry `epilogue: true` in its front matter; it is then `Epilogue: Title` everywhere. `book.py check` refuses a chapter whose heading differs.
 
 ## The author's name
 

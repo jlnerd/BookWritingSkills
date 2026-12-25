@@ -26,7 +26,7 @@ export default defineConfig({
   transformPageData(page) {
     if (/^the-relay\/\d+-/.test(page.relativePath)) page.frontmatter.byline = 'John T. Leonard'
     const chapter = /^the-relay\/(\d+)-/.exec(page.relativePath)?.[1]
-    if (chapter) page.title = `Chapter ${Number(chapter)}: ${page.frontmatter.title}`
+    if (chapter) page.title = page.frontmatter.epilogue ? `Epilogue: ${page.frontmatter.title}` : `Chapter ${Number(chapter)}: ${page.frontmatter.title}`
     page.frontmatter.recording = recording(page.relativePath)
     if (page.relativePath === 'the-relay/index.md') page.frontmatter.listen = 'Listen to the back cover'
   },
@@ -46,7 +46,7 @@ export default defineConfig({
         { text: 'Chapter 1: The Echo', link: '/the-relay/01-the-echo' },
         { text: 'Chapter 2: The World That Shouldn\'t Be There', link: '/the-relay/02-the-world-that-shouldnt-be-there' },
           { text: 'Chapter 3: The Reply', link: '/the-relay/03-the-reply' },
-          { text: 'Chapter 4: The Silent One', link: '/the-relay/04-the-silent-one' },
+          { text: 'Epilogue: The Silent One', link: '/the-relay/04-the-silent-one' },
       ] },
     ],
     outline: false,
