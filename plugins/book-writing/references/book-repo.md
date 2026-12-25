@@ -89,7 +89,7 @@ Connect or cut an unconnected line without asking the author, and record what wa
 
 ## Craft references
 
-[`craft/`](craft/) holds research on how good books and chapters are made: [planning](craft/planning.md), [chapters](craft/chapters.md), [fiction](craft/fiction.md), [dialogue](craft/dialogue.md), [nonfiction](craft/nonfiction.md), [prose and revision](craft/prose-and-revision.md), [AI habits](craft/ai-habits.md) and [unverified lore](craft/unverified-lore.md). Each skill names the files a step needs; read those, at that step.
+[`craft/`](craft/) holds research on how good books and chapters are made: [planning](craft/planning.md), [chapters](craft/chapters.md), [fiction](craft/fiction.md), [dialogue](craft/dialogue.md), [endings](craft/endings.md), [nonfiction](craft/nonfiction.md), [prose and revision](craft/prose-and-revision.md), [AI habits](craft/ai-habits.md) and [unverified lore](craft/unverified-lore.md). Each skill names the files a step needs; read those, at that step.
 
 They are defaults. **The voice guide and the author's choices win.** A reviewer mentions a departure once; after that it is the book's style. A sub-agent gets the files by path, along with the text.
 

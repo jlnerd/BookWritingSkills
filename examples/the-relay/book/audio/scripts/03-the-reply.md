@@ -202,7 +202,46 @@ Tove: We didn't ask,
 Narrator: said Tove. Her nail was on the glass over the line, not quite touching.
 Ruth: No. I don't know how we'd have asked.
 Narrator: Ruth had the label out of the log, the one that said count, and was trying to smooth it onto the first of the cases. It took her three goes.
-Narrator: Before they left, Dele wanted to see for himself that the disc had gone quiet. They turned the cabin lights off to see better.
+Narrator: Tove ran the budget from the top, and then she ran it again. The second time she had Dele read her the cell figures off the gauge, one bank after another, so that she was not taking the screen's word for it.
+Tove: We can get home,
+Narrator: said Tove. She said it in the direction of the screen first, and then turned the seat round and said it to them.
+Tove: I don't mean probably. We can run the cabin warm the whole way, fire the drive when we should, and still have the spare, with two more behind it. We're going home.
+Narrator: Ruth had a case open in her lap. She nodded several times, quickly, and could not seem to stop.
+Ruth: Say when,
+Narrator: said Ruth.
+Tove: Tonight. I've had enough of this view.
+Narrator: Getting the drive back on its mount and laying in the course took her two hours. Ruth spent them on the locker. She read what she had written there, in her large letters, about what the four grains were and who should have them if somebody came across the ship, and then she wet a cloth and began taking it off a line at a time.
+Ruth: Nobody's got to post them on for me now,
+Narrator: she said, when she saw Dele watching.
+Ruth: I'm going to have them on my own bench. The one that doesn't shake. I'd been thinking I'd want six months alone with them, with nobody asking me anything, and now I find I want somebody in the next room to shout for.
+Dele: I could be in the next room.
+Ruth: You'd have your boots off and your feet on something.
+Dele: Very likely.
+Ruth: Then yes,
+Narrator: said Ruth.
+Ruth: All right. Do.
+Narrator: He had the log open. He had been writing at the front of it, ahead of the first entry, and crossing out, and writing again.
+Tove: What's that?
+Narrator: said Tove, over her shoulder.
+Dele: What I'm going to say. When I stand up in front of them.
+Tove: The big room. The one where they don't believe you.
+Dele: That one. I thought I wanted to see their faces. I'd have the trace up behind me and I'd let it sit there.
+Narrator: He turned the page round so that she could read it.
+Dele: Only they shouldn't believe me, not on my say-so. So it starts with the sixty-one pings. What I sent, what I didn't write down, what I didn't tell the two of you. If they're going to check it they need the worst part first.
+Narrator: Tove read it through. It was not long.
+Tove: They'll have your head.
+Dele: They might. Then someone'll come out and look, and they'll need to know how careful to be.
+Narrator: She handed the log back. After a moment she reached over and tapped the second paragraph with her nail.
+Tove: You've spelled my name right. Keep that in.
+Narrator: At nine by the ship's clock she fired the drive. It was a long, even shove, nothing like the shot, and it came up through the seat and the soles of his feet and did not stop. The spoon slid to the back of the panel and stayed there. In the window the dim band began, very slowly, to draw itself together.
+Tove: It'll be raining somewhere when we get in,
+Narrator: said Tove. She had her eyes on the numbers, and then, because they were all as they should be, she took her eyes off them.
+Tove: I don't care where. I'm going to stand in it in my socks.
+Ruth: You'll complain.
+Tove: I'm counting on it.
+Narrator: She pulled the blanket up and looked at the power line once more. She did not put her nail on it.
+Tove: Wake me if anything's on fire. I'm going to bed.
+Narrator: A day out, with the drive quiet again, Dele wanted one more look at the disc while it was still big enough to see. Ruth said Tove would want one too, whatever she had said about the view, so they woke her and turned the cabin lights off.
 Narrator: The first flash came from a star they knew, a dead one in every catalog, eleven light-years off. Dele put his finger on the glass beside it. After a minute there was another, lower down, and he put a finger there too.
 Tove: That one set out eleven years ago,
 Narrator: said Tove quietly.

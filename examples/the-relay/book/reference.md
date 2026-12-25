@@ -74,6 +74,11 @@ These replace the older facts above where they differ.
 - One far disc has stopped partway through a message, and its neighbors are late.
 - The disc counts to the crew; they send the fifth flash and three small shapes (their names, known to the reader only).
 
+## Ending of chapter 3
+
+- They have power to get home with two spares. The drive fires at nine; the disc falls astern.
+- Ruth wipes the locker message. Dele's talk starts with the sixty-one pings. Tove goes to bed.
+
 ## Promises
 
 *For later books:* the makers, what ended them, the silent star.
