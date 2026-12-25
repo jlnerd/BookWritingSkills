@@ -46,6 +46,7 @@ export default defineConfig({
         { text: 'Chapter 1: The Echo', link: '/the-relay/01-the-echo' },
         { text: 'Chapter 2: The World That Shouldn\'t Be There', link: '/the-relay/02-the-world-that-shouldnt-be-there' },
           { text: 'Chapter 3: The Reply', link: '/the-relay/03-the-reply' },
+          { text: 'Chapter 4: The Silent One', link: '/the-relay/04-the-silent-one' },
       ] },
     ],
     outline: false,

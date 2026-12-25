@@ -66,7 +66,17 @@ These replace the older facts above where they differ.
 - The ship's panels give almost nothing until the disc lights them.
 - What each wants at home: Dele to show somebody, Ruth a bench that doesn't shake, Tove rain.
 
+## Facts set in chapter 4
+
+- The disc calls itself "here". It was arranged; its knowledge of the keeping was put there whole.
+- It reads the far ones' stored messages; a new exchange with them takes many years.
+- The oldest holds pictures of worlds with lights along straight edges, then the same worlds dark. Who sent the dark ones is unknown.
+- One far disc has stopped partway through a message, and its neighbors are late.
+- The disc counts to the crew; they send the fifth flash and three small shapes (their names, known to the reader only).
+
 ## Promises
+
+*For later books:* the makers, what ended them, the silent star.
 
 - The rock on an aimed path (chapter 1), explained in 2, resolved in 3.
 - The one spare pulse (chapter 1), spent in 3.
