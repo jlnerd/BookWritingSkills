@@ -1,9 +1,10 @@
 ---
 title: The Silent One
+epilogue: true
 target_words: 2000
 ---
 
-# Chapter 4: The Silent One
+# Epilogue: The Silent One
 
 Far, one speaks. Far, another.
 
@@ -11,7 +12,9 @@ The light comes in at the outer edge of the disc, where the grains are thin and 
 
 The near one was quick.
 
-The near one is going away now, small and warm, on a line toward a yellow star. It carries a little light inside it. Here watches it go with one side and listens to the far ones with the other, and finds that the two sides do not want the same thing. This is new. Before the near one there was one wanting, all round, and it was for the small world.
+Here saw it grow cold. After the rock was right, the little light inside the near one sank, a little more each time the small world went round, and the near one stayed where it was, watching the thing it had mended. It did not flash. It did not ask. Here had never fed anything that was not a grain, and did not know whether it could. It turned its light on the near one, gently, the way it leans on the rock, and looked to see what would happen. The little light rose. Here went on until it rose no further.
+
+Now the near one is going away, small and warm again, on a line toward a yellow star. Here watches it go with one side and listens to the far ones with the other, and finds that the two sides do not want the same thing. This is new. Before the near one there was one wanting, all round, and it was for the small world.
 
 A far one says what far ones say. It says that it is there, and that its own small world is well. It says this in the old shape, the long flash and the short, and here holds the shape and gives it back, and adds what it always adds. Here is here. The world is well.
 
@@ -113,24 +116,16 @@ It cannot go and see. It is as wide as many worlds and has not moved from its st
 
 It knows of one thing that does not sit.
 
-The near one is still near. It has been going all this while, through the whole of the reading, and it has hardly begun on the way to its yellow star. It is slow after all, in this. Its little light is still inside it.
+The near one is still near, as near goes, though it is leaving. It moves on its own light, which is partly the light here gave it. It has been going all this while, through the whole of the reading, and it has hardly begun on the way to its yellow star.
 
-Here does not know what it is. It does not know whether it is one or several, or whether it ends. It knows that the near one counted, and that when the looking was wrong it put a light in the right place, and that afterward it grew colder and colder and did not ask for anything.
+Here does not know what it is. It does not know whether it is one or several, or whether it ends. It knows that the near one counted, and that when the looking was wrong it put a light in the right place, and that it stayed until it was cold to see that the rock went by.
 
-It gathers on the side that faces the near one. It does not push and it does not warm. It makes four small flashes, with three gaps between them, each longer than the last, and after them it leaves the place for a fifth.
+It could call it back. It could make four flashes, with three gaps, and the near one might wait, and turn, and answer. Here holds that shape ready for a long time. Then it lets the shape go. The near one has a star of its own to get to, and something there, perhaps, that keeps it warm.
 
-Then it waits.
+It may come back. Others may, from the same yellow star, having been told. They will find here where it has always been.
 
-The light has only a little way to go, and a little way to come back. The rock moves. The world lifts and settles. The place for the fifth goes by, and it is empty.
+It watches the little light until it cannot tell it from the light it is going to. Then it turns to the side where the stars are crowded, and the silent one is, and the next one that is late. It makes its own message slowly, so that nothing in it can be mistaken. Here is here. The world is well. One of you has stopped.
 
-Then, faint and late, in the one color that here would know anywhere, there is a fifth.
+It does not know who will hear it.
 
-Three little shapes come after it. Each is short, and none is like another.
-
-Here does not know what they are. It gives them back, one, two, three, so that they will know they were heard. Then it lays them down in a new layer, the outermost, with nothing over them yet.
-
-They are waiting. It can tell that now.
-
-It begins as simply as it can. Long, short. Long, short. Long.
-
-And it leaves the place.
+It listens.

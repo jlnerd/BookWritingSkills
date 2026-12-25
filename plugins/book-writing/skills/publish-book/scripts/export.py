@@ -85,7 +85,7 @@ def epub(cover: Path | None) -> Path:
         if meta.get("part") and meta["part"] != last:
             last = meta["part"]
             parts.append(f"# {last}")
-        title = heading(stem, meta["title"])
+        title = heading(stem, meta["title"], meta)
         text = without_title(text, title)
         text = re.sub(r"^(#{2,5}) ", r"#\1 " if last else r"\1 ", text, flags=re.M)
         parts.append(f"{'##' if last else '#'} {title}\n\n*by {info['author']}*\n\n{text}")
@@ -122,7 +122,7 @@ def pdf(size: str) -> Path:
 
     contents, pages, last = [], [], None
     for stem, meta, text in chapters:
-        label_text = heading(stem, meta["title"])
+        label_text = heading(stem, meta["title"], meta)
         title, part = html.escape(label_text), html.escape(str(meta.get("part") or ""))
         if part and part != last:
             contents.append(f'<li class="part">{part}</li>')

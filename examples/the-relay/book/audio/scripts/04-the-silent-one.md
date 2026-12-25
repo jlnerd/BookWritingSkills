@@ -1,12 +1,13 @@
 ---
-title: Chapter 4: The Silent One
+title: Epilogue: The Silent One
 source: docs/the-relay/04-the-silent-one.md
 ---
-Narrator: Chapter 4: The Silent One.
+Narrator: Epilogue: The Silent One.
 Thinker: Far, one speaks. Far, another.
 Thinker: The light comes in at the outer edge of the disc, where the grains are thin and cold, and passes inward, grain to grain, until all of the disc has it. The disc has no name for itself. When it must say what it is, it says here. Here takes a long while to know a thing. It has never before noticed that it does.
 Thinker: The near one was quick.
-Thinker: The near one is going away now, small and warm, on a line toward a yellow star. It carries a little light inside it. Here watches it go with one side and listens to the far ones with the other, and finds that the two sides do not want the same thing. This is new. Before the near one there was one wanting, all round, and it was for the small world.
+Thinker: Here saw it grow cold. After the rock was right, the little light inside the near one sank, a little more each time the small world went round, and the near one stayed where it was, watching the thing it had mended. It did not flash. It did not ask. Here had never fed anything that was not a grain, and did not know whether it could. It turned its light on the near one, gently, the way it leans on the rock, and looked to see what would happen. The little light rose. Here went on until it rose no further.
+Thinker: Now the near one is going away, small and warm again, on a line toward a yellow star. Here watches it go with one side and listens to the far ones with the other, and finds that the two sides do not want the same thing. This is new. Before the near one there was one wanting, all round, and it was for the small world.
 Thinker: A far one says what far ones say. It says that it is there, and that its own small world is well. It says this in the old shape, the long flash and the short, and here holds the shape and gives it back, and adds what it always adds. Here is here. The world is well.
 Thinker: Then here adds something more.
 Thinker: There is no shape for it, and here has to make one. It tries many. Lights that are not stars. No, the far ones know of lights that are not stars: a rock that falls and burns, a flash where two grains meet. Small lights that choose. The far ones have no shape for choose, and here is not certain that it has one either. In the end it sends what happened. Here counted, and was counted back. Here looked the wrong way, and the rock went uncorrected, and the near one shone a light where the looking should be.
@@ -52,14 +53,10 @@ Thinker: Here turns to the ones that lie beside it. One has said that its neighb
 Thinker: Here waits for that one too.
 Thinker: It cannot go and see. It is as wide as many worlds and has not moved from its star since it was set there. It can look, but not so far, not well enough to see whether something is among those grains, setting each one out of its place. It can send, but the only ones it can send to are the ones that sit, as it sits, and wait to be reached.
 Thinker: It knows of one thing that does not sit.
-Thinker: The near one is still near. It has been going all this while, through the whole of the reading, and it has hardly begun on the way to its yellow star. It is slow after all, in this. Its little light is still inside it.
-Thinker: Here does not know what it is. It does not know whether it is one or several, or whether it ends. It knows that the near one counted, and that when the looking was wrong it put a light in the right place, and that afterward it grew colder and colder and did not ask for anything.
-Thinker: It gathers on the side that faces the near one. It does not push and it does not warm. It makes four small flashes, with three gaps between them, each longer than the last, and after them it leaves the place for a fifth.
-Thinker: Then it waits.
-Thinker: The light has only a little way to go, and a little way to come back. The rock moves. The world lifts and settles. The place for the fifth goes by, and it is empty.
-Thinker: Then, faint and late, in the one color that here would know anywhere, there is a fifth.
-Thinker: Three little shapes come after it. Each is short, and none is like another.
-Thinker: Here does not know what they are. It gives them back, one, two, three, so that they will know they were heard. Then it lays them down in a new layer, the outermost, with nothing over them yet.
-Thinker: They are waiting. It can tell that now.
-Thinker: It begins as simply as it can. Long, short. Long, short. Long.
-Thinker: And it leaves the place.
+Thinker: The near one is still near, as near goes, though it is leaving. It moves on its own light, which is partly the light here gave it. It has been going all this while, through the whole of the reading, and it has hardly begun on the way to its yellow star.
+Thinker: Here does not know what it is. It does not know whether it is one or several, or whether it ends. It knows that the near one counted, and that when the looking was wrong it put a light in the right place, and that it stayed until it was cold to see that the rock went by.
+Thinker: It could call it back. It could make four flashes, with three gaps, and the near one might wait, and turn, and answer. Here holds that shape ready for a long time. Then it lets the shape go. The near one has a star of its own to get to, and something there, perhaps, that keeps it warm.
+Thinker: It may come back. Others may, from the same yellow star, having been told. They will find here where it has always been.
+Thinker: It watches the little light until it cannot tell it from the light it is going to. Then it turns to the side where the stars are crowded, and the silent one is, and the next one that is late. It makes its own message slowly, so that nothing in it can be mistaken. Here is here. The world is well. One of you has stopped.
+Thinker: It does not know who will hear it.
+Thinker: It listens.

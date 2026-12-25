@@ -72,7 +72,7 @@ These replace the older facts above where they differ.
 - It reads the far ones' stored messages; a new exchange with them takes many years.
 - The oldest holds pictures of worlds with lights along straight edges, then the same worlds dark. Who sent the dark ones is unknown.
 - One far disc has stopped partway through a message, and its neighbors are late.
-- The disc counts to the crew; they send the fifth flash and three small shapes (their names, known to the reader only).
+- The disc saw them go cold and fed them. It watches them leave and does not call them back.
 
 ## Ending of chapter 3
 

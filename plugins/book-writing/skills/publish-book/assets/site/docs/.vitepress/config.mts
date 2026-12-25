@@ -8,7 +8,7 @@ const docs = join(import.meta.dirname, '..')
 const book = parse(readFileSync(join(docs, '../book/book.yml'), 'utf8'))
 const draft = book.status !== 'final'
 
-type Chapter = { file: string; title: string; part?: string }
+type Chapter = { file: string; title: string; part?: string; epilogue?: boolean }
 
 const split = (file: string) => {
   const text = readFileSync(file, 'utf8').replace(/\r\n/g, '\n')
@@ -17,7 +17,8 @@ const split = (file: string) => {
 }
 
 // `Chapter 2: Title`, numbered by file name, everywhere a chapter is named.
-const heading = (file: string, title: string) => {
+const heading = (file: string, title: string, epilogue?: boolean) => {
+  if (epilogue) return `Epilogue: ${title}`
   const number = /^(\d+)-/.exec(file)?.[1]
   return number ? `Chapter ${Number(number)}: ${title}` : title
 }
@@ -32,7 +33,7 @@ function sidebar() {
   for (const c of chapters()) {
     const part = c.part ?? 'Chapters'
     if (groups.at(-1)?.text !== part) groups.push({ text: part, items: [] })
-    groups.at(-1)!.items.push({ text: heading(c.file, c.title ?? c.file), link: `/chapters/${c.file}` })
+    groups.at(-1)!.items.push({ text: heading(c.file, c.title ?? c.file, c.epilogue), link: `/chapters/${c.file}` })
   }
   return groups
 }
@@ -62,7 +63,7 @@ export default defineConfig({
   },
   transformPageData(page) {
     const name = /^chapters\/(.+)\.md$/.exec(page.relativePath)?.[1]
-    if (name) page.title = heading(name, page.frontmatter.title ?? name)
+    if (name) page.title = heading(name, page.frontmatter.title ?? name, page.frontmatter.epilogue)
     if (name) page.frontmatter.byline = book.author
     if (name) page.frontmatter.recording = recording(name)
     if (page.relativePath === 'index.md') {
@@ -73,7 +74,7 @@ export default defineConfig({
   themeConfig: {
     draft,
     author: book.author,
-    chapters: chapters().map(c => ({ text: heading(c.file, c.title ?? c.file), part: c.part, link: `/chapters/${c.file}` })),
+    chapters: chapters().map(c => ({ text: heading(c.file, c.title ?? c.file, c.epilogue), part: c.part, link: `/chapters/${c.file}` })),
     sidebar: sidebar(),
     outline: false,
     search: { provider: 'local' },

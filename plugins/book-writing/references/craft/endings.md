@@ -50,6 +50,11 @@ No agreed figure. Long enough to do the jobs, short enough to hold interest. [Fa
 - Resolution by inner acceptance (47% of AI stories, 27% of human) and a narrator explaining the theme (77%, 52%). Claude leans to epilogues and quiet endings. [StoryScope](https://arxiv.org/pdf/2604.03136) *(part, study)* So fix a thin ending with a scene of people doing something, not a reflection, a moral or an added epilogue.
 - Restraint used as an excuse: a rule such as "keep big moments small" governs the wording, not whether the outcome is on the page. *(inference)*
 
+## Codas and epilogues
+
+- A coda starts where the last chapter stopped and moves forward. It doesn't replay an earlier scene or beat, or leave the characters as if they had not left.
+- It accounts for what the story just did: the big acts and rescues appear from the new view. A reader notices the one that is missing.
+
 ## Checks
 
 **Before drafting:** write a table with a row per main character: *want (quote), change, debt to another character, closing act*. Add a row per open promise: *quote, paid here / earlier / left for the series*. An empty cell is a missing beat.
