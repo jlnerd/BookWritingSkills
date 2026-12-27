@@ -13,8 +13,4 @@
 
 ## Install
 
-```text
-/plugin install book-writing --marketplace jlnerd/BookWritingSkills
-```
-
-It builds on [`aifactory-base`](https://github.com/jlnerd/AiFactory-BaseSkills). The repository is private for now.
+See [Install](./install). It builds on [`aifactory-base`](https://github.com/jlnerd/AiFactory-BaseSkills).
