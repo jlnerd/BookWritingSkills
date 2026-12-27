@@ -32,3 +32,7 @@ The writing skills draw on [research notes about books and chapters](plugins/boo
 ## License
 
 [Apache License 2.0](LICENSE)
+
+## About the author
+
+Learn more about John Leonard on his [Portfolio page](https://jlnerd.github.io/Portfolio/).
