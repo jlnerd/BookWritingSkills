@@ -7,6 +7,7 @@ hero:
   actions:
     - { theme: brand, text: How it works, link: /guide/how-it-works }
     - { theme: alt, text: Read the sample, link: /the-relay/ }
+    - { theme: alt, text: Install, link: /guide/install }
 features:
   - title: Your voice, chosen by ear
     details: Compare sample passages until one feels right. Every chapter is checked against it.

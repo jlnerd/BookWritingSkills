@@ -33,11 +33,13 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'How it works', link: '/guide/how-it-works' },
+      { text: 'Install', link: '/guide/install' },
       { text: 'Skills', link: '/guide/skills' },
       { text: 'Sample book', link: '/the-relay/' },
     ],
     sidebar: [
       { text: 'Guide', items: [
+        { text: 'Install', link: '/guide/install' },
         { text: 'How it works', link: '/guide/how-it-works' },
         { text: 'Skills', link: '/guide/skills' },
       ] },
