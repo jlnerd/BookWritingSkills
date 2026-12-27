@@ -87,7 +87,7 @@ Open a pull request, and merge it when all of these hold:
 
 Otherwise leave it as a draft pull request and say exactly what is needed.
 
-After merging, run `publish-book` for this chapter, then `audiobook`, then publish again with the recording. **A chapter is not finished until its player is at the top of the live page and plays.** Open the page and check before asking for sign-off.
+After merging, run `publish-book` for this chapter, then `audiobook` (its `draft` command takes the words from the chapter and asks you only for who is speaking and what each figure or table shows), then publish again with the recording. **A chapter is not finished until its player is at the top of the live page and plays.** Open the page and check before asking for sign-off.
 
 Never skip or postpone the recording because no voices were chosen: record with a provisional cast, as `audiobook` describes. The text goes live first. If recording fails, say so plainly and fix it before calling the chapter done.
 

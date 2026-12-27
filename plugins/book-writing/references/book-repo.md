@@ -16,7 +16,8 @@ briefs/NN-slug.md     # one chapter's interview answers, material and agreed pla
 chapters/NN-slug.md   # the book itself
 reviews/NN-slug.md    # findings and what was done about each
 audio/cast.yml        # voices and pronunciations
-audio/scripts/NN.md   # narration script for one chapter
+audio/notes/NN.yml    # spoken explanations of figures and tables, and who says each line
+audio/scripts/NN.md   # narration script for one chapter, drafted from its text and notes
 ```
 
 `kind` in `book.yml` is free text ("popular science", "memoir", "space opera"). It is a hint, not a mode: apply whatever checks the text in front of you needs.
