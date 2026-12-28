@@ -21,6 +21,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import yaml
@@ -107,6 +108,10 @@ def heading(stem: str, title: str, meta: dict | None = None) -> str:
     return f"Chapter {int(number[1])}: {title}" if number else str(title)
 
 
+def pictures_wanted() -> bool:
+    return (BOOK / "book.yml").is_file() and settings().get("pictures", True) is not False
+
+
 # --- check -------------------------------------------------------------------------
 
 def avoided() -> list[str]:
@@ -155,6 +160,24 @@ def check(names: list[str]) -> tuple[list[str], list[str]]:
                 errors.append(f"{path.stem}: the text must start with the heading “{wanted}”")
         if not words(prose):
             errors.append(f"{path.stem}: has no text")
+        cover = meta.get("cover")
+        if cover:
+            src = str(cover.get("src") or "") if isinstance(cover, dict) else ""
+            if not src.startswith("/") or not (Path("docs/public") / src[1:]).is_file():
+                errors.append(f"{path.stem}: chapter picture not found: {src or cover}")
+            elif not str(cover.get("alt") or "").strip():
+                errors.append(f"{path.stem}: the chapter picture needs `alt` text")
+        elif pictures_wanted():
+            errors.append(f"{path.stem}: no `cover:` picture in the front matter "
+                          "(or set `pictures: false` in book/book.yml)")
+        for alt, target in re.findall(r"!\[([^\]]*)\]\(<?([^)\s>]+)", text):
+            if not alt.strip():
+                errors.append(f"{path.stem}: image without a description: {target}")
+            if target.lower().endswith(".svg") and (path.parent / target).is_file():
+                try:
+                    ET.parse(path.parent / target)
+                except ET.ParseError as error:
+                    errors.append(f"{path.stem}: broken SVG {target}: {error}")
         for line, content in enumerate(text.splitlines(), 1):
             for hit in PLACEHOLDER.finditer(content):
                 errors.append(f"{path.stem}: placeholder left: {hit[0][:70]}")

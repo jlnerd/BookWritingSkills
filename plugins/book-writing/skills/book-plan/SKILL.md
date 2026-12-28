@@ -17,7 +17,7 @@ Follow `plan-through-questioning` from `aifactory-base`: rounds of questions thr
 3. **Why this author:** the experience, access or obsession that nobody else brings.
 4. **The spine:** the one claim the book argues, or the one question that keeps a reader turning pages.
 5. **The edges:** what the book leaves out.
-6. **Practicalities:** length, publishing route and deadline.
+6. **Practicalities:** length, publishing route and deadline. Figures and chapter pictures are on by default ([figures and pictures](../../references/figures.md)): don't ask about them, but say so and record any change the author wants.
 
 ## 2. Test the idea
 

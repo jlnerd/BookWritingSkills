@@ -60,6 +60,10 @@ Skills are named after the plugin, for example `/book-writing:book-plan`. Type `
 - `revise-chapter`: applies your notes and follows their effects into other chapters.
 - `publish-book`: the reading site as you write, and EPUB and print PDF at the end.
 
+## Figures and pictures
+
+Books get them by default, fitted to the kind: charts, maps and diagrams with sources in nonfiction, maps where useful in stories, and a labeled AI-made picture atop each chapter. You see the list in each chapter plan. [The rules](plugins/book-writing/references/figures.md).
+
 ## Craft references
 
 The writing skills draw on [research notes about books and chapters](plugins/book-writing/references/craft), with a link for each sourced point and unverified lore kept apart. They are defaults: your voice guide and choices win.

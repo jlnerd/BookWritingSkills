@@ -28,7 +28,7 @@ Before editing, write down what is wrong and at what level: **text** (this passa
 
 ## 3. Follow the effects
 
-If a fact, name, event or term changed, update `reference.md` and search every other chapter for it. Fix small mismatches in the same pull request. For anything bigger, list it and ask.
+If a fact, name, event or term changed, update `reference.md` and search every other chapter for it, its figures, captions, spoken notes and picture prompts included ([figures and pictures](../../references/figures.md)). Fix small mismatches in the same pull request. For anything bigger, list it and ask.
 
 ## 4. Learn from it
 

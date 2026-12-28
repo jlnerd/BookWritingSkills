@@ -48,6 +48,8 @@ nav .part { margin-top: 1em; font-weight: bold; }
 h1, h2, h3 { break-after: avoid; hyphens: none; }
 p { margin: 0; text-align: justify; orphans: 2; widows: 2; }
 p + p { text-indent: 1.4em; }
+.art { text-indent: 0; break-after: avoid; }
+.label { text-indent: 0; font-size: 8pt; font-style: italic; }
 img, table, pre, blockquote { max-width: 100%%; break-inside: avoid; margin: 1em 0; }
 """
 
@@ -68,10 +70,19 @@ def without_title(text: str, title: str) -> str:
     return re.sub(rf"\A#\s+{re.escape(title)}\s*\n", "", text).strip()
 
 
+def picture(info: dict, meta: dict) -> tuple[str, str, str] | None:
+    """The chapter picture as (path under docs/public, description, AI label)."""
+    cover = meta.get("cover")
+    if not cover:
+        return None
+    return (cover["src"].lstrip("/"), " ".join(str(cover.get("alt", "")).split()),
+            info.get("picture_label") or "An AI-made illustration.")
+
+
 def pandoc(text: str, *options: str) -> str:
     # raw_html is off so that a stray < in the prose stays text.
     result = subprocess.run(
-        ["pandoc", "-f", "markdown-raw_html-raw_tex+smart", *options], input=text, text=True,
+        ["pandoc", "-f", "markdown-raw_html-raw_tex-implicit_figures+smart", *options], input=text, text=True,
         capture_output=True)
     if result.returncode:
         raise BookError(f"pandoc failed: {result.stderr.strip()}")
@@ -88,6 +99,11 @@ def epub(cover: Path | None) -> Path:
         title = heading(stem, meta["title"], meta)
         text = without_title(text, title)
         text = re.sub(r"^(#{2,5}) ", r"#\1 " if last else r"\1 ", text, flags=re.M)
+        art = picture(info, meta)
+        if art:
+            src, alt, label = art
+            alt = alt.replace("\\", "\\\\").replace('"', '\\"')
+            text = f'![]({src}){{alt="{alt}"}}\n\n*{label}*\n\n{text}'
         parts.append(f"{'##' if last else '#'} {title}\n\n*by {info['author']}*\n\n{text}")
     data = {k: info[k] for k in ("title", "author", "description") if info.get(k)}
     data["lang"] = info.get("language", "en")
@@ -129,7 +145,13 @@ def pdf(size: str) -> Path:
         contents.append(f'<li><a href="#c-{stem}">{title}</a></li>')
         label = f'<p class="part">{part}</p>' if part and part != last else ""
         prose = pandoc(without_title(text, label_text), "-t", "html5", f"--id-prefix={stem}-")
-        pages.append(f'<section class="chapter" id="c-{stem}">{label}<h1>{title}</h1><p class="byline">by {html.escape(info["author"])}</p>{prose}</section>')
+        prose = re.sub(r"<p>(<img [^>]*>)</p>", r'<p class="art">\1</p>', prose)
+        art, top = picture(info, meta), ""
+        if art:
+            src, alt, note = art
+            top = (f'<p class="art"><img src="../public/{html.escape(src)}" alt="{html.escape(alt)}"></p>'
+                   f'<p class="label">{html.escape(note)}</p>')
+        pages.append(f'<section class="chapter" id="c-{stem}">{label}<h1>{title}</h1><p class="byline">by {html.escape(info["author"])}</p>{top}{prose}</section>')
         last = part
     page = (f'<!doctype html><html lang="{info.get("language", "en")}"><head><meta charset="utf-8">'
             f'<title>{html.escape(info["title"])}</title><meta name="author" '

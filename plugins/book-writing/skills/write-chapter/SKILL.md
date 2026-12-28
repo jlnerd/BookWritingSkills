@@ -31,7 +31,7 @@ Ask them with `AskUserQuestion`, as [the book repo rules](../../references/book-
 
 ## 2. Gather
 
-Research what the chapter needs. Open and read each source, then add its claims to `reference.md`. For fiction, research the real details the story leans on.
+Research what the chapter needs, including the data for its figures ([figures and pictures](../../references/figures.md)). Open and read each source, then add its claims to `reference.md`. For fiction, research the real details the story leans on.
 
 ## 3. Plan the chapter
 
@@ -49,6 +49,8 @@ Write a short plan: the opening, each section or scene with its purpose, the tur
 - **The first or last chapter** of the book has its own checks in [chapters](../../references/craft/chapters.md).
 - **An ending** (the last chapter, or the last in a main character's view): read [endings](../../references/craft/endings.md) and put its before-drafting table in the plan.
 
+- **Picture and figures:** read [figures and pictures](../../references/figures.md), which every book follows unless the author turned it off. List the chapter's picture (the scene, in a line) and each figure: what it shows, the point it makes, and its data's source.
+
 Show the author the plan as an HTML page, as [the book repo rules](../../references/book-repo.md) describe, and agree it before drafting. Save it in the brief. If the interview shows the outline is wrong for this chapter, say so now.
 
 ## 4. Draft and self-revise
@@ -58,6 +60,8 @@ Show the author the plan as an HTML page, as [the book repo rules](../../referen
 - Start where it gets interesting, and don't stop to polish the opening.
 - End when it's done. Fiction and most memoir don't sum up; technical and argument books may open with an overview and close with a recap.
 - Write the whole draft before changing any of it.
+
+Make the planned figures and the chapter picture as [figures and pictures](../../references/figures.md) says, and look at each one. Keep to the agreed list; if a figure turns out to have no honest data, drop it and say so at sign-off.
 
 Then revise it, big things first, using [prose and revision](../../references/craft/prose-and-revision.md):
 
@@ -82,6 +86,7 @@ Open a pull request, and merge it when all of these hold:
 
 - the review has no open serious finding;
 - no `[Author: ...]` or `[Verify: ...]` placeholder is left;
+- the chapter picture and the planned figures are in place;
 - nothing is waiting on a privacy or confidentiality answer;
 - the site builds.
 

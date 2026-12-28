@@ -10,7 +10,7 @@ The writer can't see their own blind spots, so each reviewer is a **fresh sub-ag
 
 ## 1. Quick checks
 
-Before spending on reviewers, look for leftover placeholders, broken links or images, a length far from the target, names or terms spelled differently from `reference.md`, and phrases on the voice guide's avoid list. Report these first.
+Before spending on reviewers, look for leftover placeholders, broken links or images, a length far from the target, names or terms spelled differently from `reference.md`, phrases on the voice guide's avoid list, and a missing chapter picture or planned figure (see [figures and pictures](../../references/figures.md)). Look at the picture and every figure as rendered, at phone width. Report these first.
 
 ## 2. Structure and reader
 
@@ -35,7 +35,7 @@ Run two more in parallel on the revised text.
 | Reviewer | Reads | Looks for |
 | --- | --- | --- |
 | **Voice** | the chapter, `voice.md`, [AI habits](../../references/craft/ai-habits.md) | Passages that don't sound like the approved samples. AI habits of the sentence. Repeated openings, rhythms and images. |
-| **Truth and consistency** | the chapter, `reference.md`, its sources, earlier chapters | Claims without support, sources that don't say what the text says, contradictions, timeline slips, dropped threads, invented facts about the author, private details about real people. Check dates, places and numbers hardest, especially against facts set much earlier and in the middle of a long chapter. |
+| **Truth and consistency** | the chapter, its picture and figures, `reference.md`, its sources, earlier chapters | Claims without support, sources that don't say what the text says, contradictions, timeline slips, dropped threads, invented facts about the author, private details about real people. Check dates, places and numbers hardest, especially against facts set much earlier and in the middle of a long chapter. Figures whose numbers, labels or places differ from the source or the text. Wrong or anachronistic things in the picture. |
 
 The truth reviewer applies what fits: a novel has no citations to check, and a memoir needs both facts and continuity.
 
