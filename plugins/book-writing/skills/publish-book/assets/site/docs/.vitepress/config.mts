@@ -66,6 +66,7 @@ export default defineConfig({
     if (name) page.title = heading(name, page.frontmatter.title ?? name, page.frontmatter.epilogue)
     if (name) page.frontmatter.byline = book.author
     if (name) page.frontmatter.recording = recording(name)
+    if (name) page.frontmatter.coverLabel = book.picture_label || 'An AI-made illustration.'
     if (page.relativePath === 'index.md') {
       page.frontmatter.recording = recording('back-cover', join(docs, '../book/back-cover.md'))
       page.frontmatter.listen = 'Listen to the back cover'

@@ -14,6 +14,10 @@ voice.md              # the voice guide, with approved sample passages
 reference.md          # what must stay true: see below
 briefs/NN-slug.md     # one chapter's interview answers, material and agreed plan
 chapters/NN-slug.md   # the book itself
+chapters/figures/     # one folder of SVG figures per chapter
+docs/public/chapters/ # the picture at the top of each chapter
+pictures.yml          # the prompt and seed behind each picture
+figures/              # scripts that draw figures, if any
 reviews/NN-slug.md    # findings and what was done about each
 audio/cast.yml        # voices and pronunciations
 audio/notes/NN.yml    # spoken explanations of figures and tables, and who says each line
@@ -21,6 +25,10 @@ audio/scripts/NN.md   # narration script for one chapter, drafted from its text 
 ```
 
 `kind` in `book.yml` is free text ("popular science", "memoir", "space opera"). It is a hint, not a mode: apply whatever checks the text in front of you needs.
+
+## Figures and pictures
+
+Books have them by default, fitted to the kind: see [figures and pictures](figures.md).
 
 ## The back cover
 

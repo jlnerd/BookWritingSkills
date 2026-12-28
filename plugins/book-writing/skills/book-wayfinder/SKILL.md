@@ -55,7 +55,7 @@ Create it as a map issue that is a child of the book map, titled with its own nu
 | Author sign-off | questioning | section 4 | draft |
 | Update the book map | task | section 5 | sign-off |
 
-- Agreeing the chapter plan is this map's go. Don't ask for another.
+- Agreeing the chapter plan is this map's go. Don't ask for another. The plan includes the chapter's picture and figures ([figures and pictures](../../references/figures.md)).
 - If research changes the plan in a way that matters, bring it back to the author before drafting.
 - There is no `qa` or `report` ticket at this level: `review-chapter` runs inside the draft ticket, and the sign-off is the real test.
 - A chapter map is a good place to start a fresh session. Everything it needs is in the repo and on the map.

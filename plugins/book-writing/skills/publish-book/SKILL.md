@@ -8,12 +8,12 @@ argument-hint: "[setup | chapter number | final]"
 
 Publishes only what is merged on the main branch. Read [the book repo rules](../../references/book-repo.md) first.
 
-**Never publish** `briefs/`, `reviews/`, `plan/`, `voice.md` or `reference.md`. They hold private material. Build from a list of what is allowed, `chapters/` and their images, not a list of what to leave out.
+**Never publish** `briefs/`, `reviews/`, `plan/`, `voice.md` or `reference.md`. They hold private material. Build from a list of what is allowed, `chapters/`, their figures and their pictures (`docs/public/chapters/`), not a list of what to leave out.
 
 ## setup
 
 1. Confirm the author agreed to a public site (see `book-wayfinder`, step 1). Without a clear yes, build it locally only.
-2. Create a VitePress site: a title page with the cover, author, back cover and its audio player, a contents page, and one page per chapter, each headed `Chapter N: Title` ([chapter headings](../../references/book-repo.md)). Design it for long reading: a book typeface, about 65 characters a line, light and dark themes, and previous and next links. Check it at phone width.
+2. Create a VitePress site: a title page with the cover, author, back cover and its audio player, a contents page, and one page per chapter, each headed `Chapter N: Title` ([chapter headings](../../references/book-repo.md)), with its picture and AI label on top ([figures and pictures](../../references/figures.md)). Design it for long reading: a book typeface, about 65 characters a line, light and dark themes, and previous and next links. Check it at phone width.
 3. While `book.yml` says draft, show a draft banner on every page and add a no-index tag. This asks search engines to stay away. It doesn't stop anyone with the link.
 4. Publish by pushing the built site to the `gh-pages` branch, which uses no build minutes of the author's own. Give the author the one-time setting: **Settings > Pages > Deploy from a branch > gh-pages**.
 
