@@ -96,4 +96,4 @@ After merging, run `publish-book` for this chapter, then `audiobook` (its `draft
 
 Never skip or postpone the recording because no voices were chosen: record with a provisional cast, as `audiobook` describes. The text goes live first. If recording fails, say so plainly and fix it before calling the chapter done.
 
-Finish with the link, a two-line summary, and the part you're least sure of, and ask the author to read it and sign off. **Don't start the next chapter** until they do.
+Finish with the link, a two-line summary, and the part you're least sure of, and ask the author to read it and sign off. In a `book-wayfinder` session, close the draft/implement ticket once merged, pushed, and recorded, and post the sign-off request on the chapter map's `Author sign-off` ticket. **Don't start the next chapter** until they do.
