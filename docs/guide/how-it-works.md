@@ -12,5 +12,3 @@ The planning, voice, writing, review and revision steps draw on research notes a
 Books get figures and pictures by default: charts, maps and diagrams with sources in nonfiction, maps where useful in stories, and a labeled AI-made picture atop each chapter.
 
 Questions always arrive in a dialog, and anything you need to review arrives as a page you can open.
-
-> **Status:** early. The sample story is the first real use, and parts such as publishing and audio are still being tried.
