@@ -64,4 +64,4 @@ Show the promise, the arcs and the outline as an HTML page (see [the book repo r
 
 ## 5. Draft the back cover
 
-With the premise approved, write the back cover in `book/back-cover.md`, following [the book repo rules](../../references/book-repo.md). Have it reviewed by an Opus sub-agent as those rules say, then show it as an HTML page and get the author's approval before it is published. Once approved, record it with `audiobook` so the title page has its player. Then suggest `book-cover`.
+With the premise approved, write the back cover in `book/back-cover.md`, following [the book repo rules](../../references/book-repo.md). Have it reviewed by an Opus sub-agent as those rules say, then show it as an HTML page and get the author's approval before it is published. Once approved, record it with `audiobook` so the title page has its player. Then run `book-cover` **by default** to design a full-color cover (skip it only if the author explicitly asks not to).
