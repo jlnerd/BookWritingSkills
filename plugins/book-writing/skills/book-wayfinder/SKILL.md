@@ -41,6 +41,8 @@ Never write the book in one pass. What a chapter turns out to be changes what th
 
 Keep it a sketch. Later chapters are **not** tickets: they stay under "Not yet specified", one line each, because their detail depends on chapters not yet written.
 
+**Cover by default:** always include designing a full-color book cover via `book-cover` unless the author explicitly asks to skip it.
+
 Ask for the go once the voice is chosen. It allows chapters to be merged and published to the reading site as they are finished. It does **not** allow starting the next chapter without a sign-off.
 
 ## 3. A chapter map

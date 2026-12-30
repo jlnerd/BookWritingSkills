@@ -6,6 +6,8 @@ argument-hint: "[ideas, colors or a complaint about the current cover]"
 
 # Book cover
 
+**Default for every book:** always design a full-color book cover (skip only if the author explicitly asks not to, and use monochrome only if requested).
+
 Read [the book repo rules](../../references/book-repo.md), `plan/promise.md` and the back cover first.
 
 ## The bar
